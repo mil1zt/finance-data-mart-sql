@@ -1,0 +1,803 @@
+line_id,voucher_no,voucher_type,posting_date,party_id,reference,narration,account_code,debit,credit,source
+L00001,BP-0039,Payment,2026-10-01,P009,SAL-SEP,Salaries for September 2026 paid,2300,482000,0,GL
+L00002,BP-0039,Payment,2026-10-01,P009,SAL-SEP,Salaries for September 2026 paid,1010,0,482000,GL
+L00003,BP-0046,Payment,2026-10-01,P033,SLE/RENT/10,Warehouse rent Oct-26,6100,150000,0,GL
+L00004,BP-0046,Payment,2026-10-01,P033,SLE/RENT/10,Warehouse rent Oct-26,1310,27000,0,GL
+L00005,BP-0046,Payment,2026-10-01,P033,SLE/RENT/10,Warehouse rent Oct-26,2200,0,15000,GL
+L00006,BP-0046,Payment,2026-10-01,P033,SLE/RENT/10,Warehouse rent Oct-26,1010,0,162000,GL
+L00007,BP-0080,Payment,2026-10-01,P031,SGI/POL/88213,Stock & property insurance - annual premium (1 Oct 26 - 30 Sep 27),6920,120000,0,GL
+L00008,BP-0080,Payment,2026-10-01,P031,SGI/POL/88213,Stock & property insurance - annual premium (1 Oct 26 - 30 Sep 27),1310,21600,0,GL
+L00009,BP-0080,Payment,2026-10-01,P031,SGI/POL/88213,Stock & property insurance - annual premium (1 Oct 26 - 30 Sep 27),1010,0,141600,GL
+L00010,BP-0001,Payment,2026-10-02,P017,KA/08/215,Paid Kolhapur Agro Parts against KA/08/215,2000,291690,0,GL
+L00011,BP-0001,Payment,2026-10-02,P017,KA/08/215,Paid Kolhapur Agro Parts against KA/08/215,1010,0,291690,GL
+L00012,CV-0001,Contra,2026-10-02,,PC-10,Cash withdrawn for petty cash,1000,20000,0,GL
+L00013,CV-0001,Contra,2026-10-02,,PC-10,Cash withdrawn for petty cash,1010,0,20000,GL
+L00014,SV-0001,Sales,2026-10-02,P021,STS/26-27/0248,Sales to Medak Auto Components Pvt Ltd - Fasteners,1100,658086,0,GL
+L00015,SV-0001,Sales,2026-10-02,P021,STS/26-27/0248,Sales to Medak Auto Components Pvt Ltd - Fasteners,4000,0,557700,GL
+L00016,SV-0001,Sales,2026-10-02,P021,STS/26-27/0248,Sales to Medak Auto Components Pvt Ltd - Fasteners,2100,0,100386,GL
+L00017,BR-0001,Receipt,2026-10-03,P039,STS/26-27/0216,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0216,1010,537962,0,GL
+L00018,BR-0001,Receipt,2026-10-03,P039,STS/26-27/0216,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0216,1100,0,537962,GL
+L00019,SV-0002,Sales,2026-10-03,P023,STS/26-27/0249,Sales to Nalgonda Precision Castings Pvt Ltd - Power tools,1100,566046,0,GL
+L00020,SV-0002,Sales,2026-10-03,P023,STS/26-27/0249,Sales to Nalgonda Precision Castings Pvt Ltd - Power tools,4000,0,479700,GL
+L00021,SV-0002,Sales,2026-10-03,P023,STS/26-27/0249,Sales to Nalgonda Precision Castings Pvt Ltd - Power tools,2100,0,86346,GL
+L00022,SV-0003,Sales,2026-10-03,P013,STS/26-27/0250,Sales to Hitech City Facilities LLP - Bearings,1100,345268,0,GL
+L00023,SV-0003,Sales,2026-10-03,P013,STS/26-27/0250,Sales to Hitech City Facilities LLP - Bearings,4000,0,292600,GL
+L00024,SV-0003,Sales,2026-10-03,P013,STS/26-27/0250,Sales to Hitech City Facilities LLP - Bearings,2100,0,52668,GL
+L00025,BP-0041,Payment,2026-10-05,P016,KRK/SEP,Paid K. Ravi Kumar (Sales Agent) against KRK/SEP,2000,39200,0,GL
+L00026,BP-0041,Payment,2026-10-05,P016,KRK/SEP,Paid K. Ravi Kumar (Sales Agent) against KRK/SEP,1010,0,39200,GL
+L00027,BR-0002,Receipt,2026-10-05,P018,STS/26-27/0218,Received from Kurnool Power Equipments against STS/26-27/0218,1010,473062,0,GL
+L00028,BR-0002,Receipt,2026-10-05,P018,STS/26-27/0218,Received from Kurnool Power Equipments against STS/26-27/0218,1100,0,473062,GL
+L00029,SV-0004,Sales,2026-10-05,P013,STS/26-27/0251,Sales to Hitech City Facilities LLP - Power tools,1100,561680,0,GL
+L00030,SV-0004,Sales,2026-10-05,P013,STS/26-27/0251,Sales to Hitech City Facilities LLP - Power tools,4000,0,476000,GL
+L00031,SV-0004,Sales,2026-10-05,P013,STS/26-27/0251,Sales to Hitech City Facilities LLP - Power tools,2100,0,85680,GL
+L00032,SV-0005,Sales,2026-10-05,P023,STS/26-27/0252,Sales to Nalgonda Precision Castings Pvt Ltd - Valves,1100,467634,0,GL
+L00033,SV-0005,Sales,2026-10-05,P023,STS/26-27/0252,Sales to Nalgonda Precision Castings Pvt Ltd - Valves,4000,0,396300,GL
+L00034,SV-0005,Sales,2026-10-05,P023,STS/26-27/0252,Sales to Nalgonda Precision Castings Pvt Ltd - Valves,2100,0,71334,GL
+L00035,SV-0006,Sales,2026-10-05,P039,STS/26-27/0253,Sales to Vizag Marine Services Pvt Ltd - Fasteners,1100,289218,0,GL
+L00036,SV-0006,Sales,2026-10-05,P039,STS/26-27/0253,Sales to Vizag Marine Services Pvt Ltd - Fasteners,4000,0,245100,GL
+L00037,SV-0006,Sales,2026-10-05,P039,STS/26-27/0253,Sales to Vizag Marine Services Pvt Ltd - Fasteners,2100,0,44118,GL
+L00038,SV-0007,Sales,2026-10-05,P040,STS/26-27/0254,Sales to Warangal Agro Machinery - Agricultural machinery parts,1100,354165,0,GL
+L00039,SV-0007,Sales,2026-10-05,P040,STS/26-27/0254,Sales to Warangal Agro Machinery - Agricultural machinery parts,4000,0,337300,GL
+L00040,SV-0007,Sales,2026-10-05,P040,STS/26-27/0254,Sales to Warangal Agro Machinery - Agricultural machinery parts,2100,0,16865,GL
+L00041,PV-0001,Purchase,2026-10-06,P032,SB/10/183,Purchase from Shree Balaji Tools Distributors - Power tools,5000,273000,0,GL
+L00042,PV-0001,Purchase,2026-10-06,P032,SB/10/183,Purchase from Shree Balaji Tools Distributors - Power tools,1310,49140,0,GL
+L00043,PV-0001,Purchase,2026-10-06,P032,SB/10/183,Purchase from Shree Balaji Tools Distributors - Power tools,2000,0,322140,GL
+L00044,BP-0042,Payment,2026-10-07,P001,AC/SEP/26,Paid Annapurna Caterers against AC/SEP/26,2000,26250,0,GL
+L00045,BP-0042,Payment,2026-10-07,P001,AC/SEP/26,Paid Annapurna Caterers against AC/SEP/26,1010,0,26250,GL
+L00046,BP-0043,Payment,2026-10-07,P015,CHL-SEP,TDS for September 2026 deposited (Challan 281),2200,43600,0,GL
+L00047,BP-0043,Payment,2026-10-07,P015,CHL-SEP,TDS for September 2026 deposited (Challan 281),1010,0,43600,GL
+L00048,PV-0002,Purchase,2026-10-07,P017,KA/10/363,Purchase from Kolhapur Agro Parts - Agricultural machinery parts,5000,214000,0,GL
+L00049,PV-0002,Purchase,2026-10-07,P017,KA/10/363,Purchase from Kolhapur Agro Parts - Agricultural machinery parts,1310,10700,0,GL
+L00050,PV-0002,Purchase,2026-10-07,P017,KA/10/363,Purchase from Kolhapur Agro Parts - Agricultural machinery parts,2000,0,224700,GL
+L00051,PV-0044,Purchase,2026-10-07,P037,SCM/10/31,Freight outward,6400,43880,0,GL
+L00052,PV-0044,Purchase,2026-10-07,P037,SCM/10/31,Freight outward,1310,7898,0,GL
+L00053,PV-0044,Purchase,2026-10-07,P037,SCM/10/31,Freight outward,2200,0,878,GL
+L00054,PV-0044,Purchase,2026-10-07,P037,SCM/10/31,Freight outward,2000,0,50900,GL
+L00055,SV-0008,Sales,2026-10-07,P026,STS/26-27/0255,Sales to Pune Hydraulics Pvt Ltd - Power tools,1100,428458,0,GL
+L00056,SV-0008,Sales,2026-10-07,P026,STS/26-27/0255,Sales to Pune Hydraulics Pvt Ltd - Power tools,4000,0,363100,GL
+L00057,SV-0008,Sales,2026-10-07,P026,STS/26-27/0255,Sales to Pune Hydraulics Pvt Ltd - Power tools,2100,0,65358,GL
+L00058,SV-0009,Sales,2026-10-07,P026,STS/26-27/0256,Sales to Pune Hydraulics Pvt Ltd - Valves,1100,316476,0,GL
+L00059,SV-0009,Sales,2026-10-07,P026,STS/26-27/0256,Sales to Pune Hydraulics Pvt Ltd - Valves,4000,0,268200,GL
+L00060,SV-0009,Sales,2026-10-07,P026,STS/26-27/0256,Sales to Pune Hydraulics Pvt Ltd - Valves,2100,0,48276,GL
+L00061,PV-0003,Purchase,2026-10-08,P024,NV/10/661,Purchase from Nashik Valve Works - Valves,5000,292300,0,GL
+L00062,PV-0003,Purchase,2026-10-08,P024,NV/10/661,Purchase from Nashik Valve Works - Valves,1310,52614,0,GL
+L00063,PV-0003,Purchase,2026-10-08,P024,NV/10/661,Purchase from Nashik Valve Works - Valves,2000,0,344914,GL
+L00064,SV-0010,Sales,2026-10-08,P026,STS/26-27/0257,Sales to Pune Hydraulics Pvt Ltd - Valves,1100,284026,0,GL
+L00065,SV-0010,Sales,2026-10-08,P026,STS/26-27/0257,Sales to Pune Hydraulics Pvt Ltd - Valves,4000,0,240700,GL
+L00066,SV-0010,Sales,2026-10-08,P026,STS/26-27/0257,Sales to Pune Hydraulics Pvt Ltd - Valves,2100,0,43326,GL
+L00067,BP-0040,Payment,2026-10-10,P029,RA/SEP/26,"Paid Rao & Associates, Chartered Accountants against RA/SEP/26",2000,32400,0,GL
+L00068,BP-0040,Payment,2026-10-10,P029,RA/SEP/26,"Paid Rao & Associates, Chartered Accountants against RA/SEP/26",1010,0,32400,GL
+L00069,BP-0050,Payment,2026-10-10,P010,FN/10/26,Broadband charges,6940,3500,0,GL
+L00070,BP-0050,Payment,2026-10-10,P010,FN/10/26,Broadband charges,1310,630,0,GL
+L00071,BP-0050,Payment,2026-10-10,P010,FN/10/26,Broadband charges,1010,0,4130,GL
+L00072,PV-0004,Purchase,2026-10-10,P024,NV/10/783,Purchase from Nashik Valve Works - Valves,5000,281300,0,GL
+L00073,PV-0004,Purchase,2026-10-10,P024,NV/10/783,Purchase from Nashik Valve Works - Valves,1310,50634,0,GL
+L00074,PV-0004,Purchase,2026-10-10,P024,NV/10/783,Purchase from Nashik Valve Works - Valves,2000,0,331934,GL
+L00075,SV-0011,Sales,2026-10-10,P039,STS/26-27/0258,Sales to Vizag Marine Services Pvt Ltd - Fasteners,1100,596018,0,GL
+L00076,SV-0011,Sales,2026-10-10,P039,STS/26-27/0258,Sales to Vizag Marine Services Pvt Ltd - Fasteners,4000,0,505100,GL
+L00077,SV-0011,Sales,2026-10-10,P039,STS/26-27/0258,Sales to Vizag Marine Services Pvt Ltd - Fasteners,2100,0,90918,GL
+L00078,BP-0045,Payment,2026-10-12,P035,ELEC-SEP,Electricity bill Sep-26 paid (accrued at 30 Sep),2400,44200,0,GL
+L00079,BP-0045,Payment,2026-10-12,P035,ELEC-SEP,Electricity bill Sep-26 paid (accrued at 30 Sep),1010,0,44200,GL
+L00080,BR-0003,Receipt,2026-10-12,P040,STS/26-27/0219,Received from Warangal Agro Machinery against STS/26-27/0219,1010,512085,0,GL
+L00081,BR-0003,Receipt,2026-10-12,P040,STS/26-27/0219,Received from Warangal Agro Machinery against STS/26-27/0219,1100,0,512085,GL
+L00082,PV-0045,Purchase,2026-10-12,P037,SCM/10/32,Freight outward,6400,44840,0,GL
+L00083,PV-0045,Purchase,2026-10-12,P037,SCM/10/32,Freight outward,1310,8071,0,GL
+L00084,PV-0045,Purchase,2026-10-12,P037,SCM/10/32,Freight outward,2200,0,897,GL
+L00085,PV-0045,Purchase,2026-10-12,P037,SCM/10/32,Freight outward,2000,0,52014,GL
+L00086,SV-0012,Sales,2026-10-12,P005,STS/26-27/0259,Sales to Bidar Steel Structures - Rubber goods,1100,302434,0,GL
+L00087,SV-0012,Sales,2026-10-12,P005,STS/26-27/0259,Sales to Bidar Steel Structures - Rubber goods,4000,0,256300,GL
+L00088,SV-0012,Sales,2026-10-12,P005,STS/26-27/0259,Sales to Bidar Steel Structures - Rubber goods,2100,0,46134,GL
+L00089,BP-0004,Payment,2026-10-13,P028,RF/09/503,Paid Rajkot Fasteners Co against RF/09/503,2000,552594,0,GL
+L00090,BP-0004,Payment,2026-10-13,P028,RF/09/503,Paid Rajkot Fasteners Co against RF/09/503,1010,0,552594,GL
+L00091,CP-0002,Cash Payment,2026-10-13,P025,PCV-10-2,Stationery,6900,4410,0,GL
+L00092,CP-0002,Cash Payment,2026-10-13,P025,PCV-10-2,Stationery,1000,0,4410,GL
+L00093,SV-0013,Sales,2026-10-13,P005,STS/26-27/0260,Sales to Bidar Steel Structures - Valves,1100,237062,0,GL
+L00094,SV-0013,Sales,2026-10-13,P005,STS/26-27/0260,Sales to Bidar Steel Structures - Valves,4000,0,200900,GL
+L00095,SV-0013,Sales,2026-10-13,P005,STS/26-27/0260,Sales to Bidar Steel Structures - Valves,2100,0,36162,GL
+L00096,SV-0014,Sales,2026-10-13,P030,STS/26-27/0261,Sales to Secunderabad Pump Works - Rubber goods,1100,263730,0,GL
+L00097,SV-0014,Sales,2026-10-13,P030,STS/26-27/0261,Sales to Secunderabad Pump Works - Rubber goods,4000,0,223500,GL
+L00098,SV-0014,Sales,2026-10-13,P030,STS/26-27/0261,Sales to Secunderabad Pump Works - Rubber goods,2100,0,40230,GL
+L00099,SV-0015,Sales,2026-10-14,P005,STS/26-27/0262,Sales to Bidar Steel Structures - Rubber goods,1100,375594,0,GL
+L00100,SV-0015,Sales,2026-10-14,P005,STS/26-27/0262,Sales to Bidar Steel Structures - Rubber goods,4000,0,318300,GL
+L00101,SV-0015,Sales,2026-10-14,P005,STS/26-27/0262,Sales to Bidar Steel Structures - Rubber goods,2100,0,57294,GL
+L00102,SV-0016,Sales,2026-10-14,P002,STS/26-27/0263,Sales to Apex Fabricators Pvt Ltd - Fasteners,1100,228330,0,GL
+L00103,SV-0016,Sales,2026-10-14,P002,STS/26-27/0263,Sales to Apex Fabricators Pvt Ltd - Fasteners,4000,0,193500,GL
+L00104,SV-0016,Sales,2026-10-14,P002,STS/26-27/0263,Sales to Apex Fabricators Pvt Ltd - Fasteners,2100,0,34830,GL
+L00105,BP-0007,Payment,2026-10-15,P032,SB/09/103,Paid Shree Balaji Tools Distributors against SB/09/103,2000,233050,0,GL
+L00106,BP-0007,Payment,2026-10-15,P032,SB/09/103,Paid Shree Balaji Tools Distributors against SB/09/103,1010,0,233050,GL
+L00107,BR-0004,Receipt,2026-10-15,P040,STS/26-27/0220,Received from Warangal Agro Machinery against STS/26-27/0220,1010,582330,0,GL
+L00108,BR-0004,Receipt,2026-10-15,P040,STS/26-27/0220,Received from Warangal Agro Machinery against STS/26-27/0220,1100,0,582330,GL
+L00109,BR-0016,Receipt,2026-10-15,P002,STS/26-27/0233,Received from Apex Fabricators Pvt Ltd against STS/26-27/0233,1010,274822,0,GL
+L00110,BR-0016,Receipt,2026-10-15,P002,STS/26-27/0233,Received from Apex Fabricators Pvt Ltd against STS/26-27/0233,1100,0,274822,GL
+L00111,BR-0017,Receipt,2026-10-15,P002,STS/26-27/0234,Received from Apex Fabricators Pvt Ltd against STS/26-27/0234,1010,206500,0,GL
+L00112,BR-0017,Receipt,2026-10-15,P002,STS/26-27/0234,Received from Apex Fabricators Pvt Ltd against STS/26-27/0234,1100,0,206500,GL
+L00113,BP-0010,Payment,2026-10-16,P008,DR/09/561,Paid Deccan Rubber Products against DR/09/561,2000,508698,0,GL
+L00114,BP-0010,Payment,2026-10-16,P008,DR/09/561,Paid Deccan Rubber Products against DR/09/561,1010,0,508698,GL
+L00115,BR-0009,Receipt,2026-10-16,P018,STS/26-27/0225,Received from Kurnool Power Equipments against STS/26-27/0225,1010,260072,0,GL
+L00116,BR-0009,Receipt,2026-10-16,P018,STS/26-27/0225,Received from Kurnool Power Equipments against STS/26-27/0225,1100,0,260072,GL
+L00117,PV-0005,Purchase,2026-10-16,P008,DR/10/534,Purchase from Deccan Rubber Products - Rubber goods,5000,279400,0,GL
+L00118,PV-0005,Purchase,2026-10-16,P008,DR/10/534,Purchase from Deccan Rubber Products - Rubber goods,1310,50292,0,GL
+L00119,PV-0005,Purchase,2026-10-16,P008,DR/10/534,Purchase from Deccan Rubber Products - Rubber goods,2000,0,329692,GL
+L00120,PV-0006,Purchase,2026-10-16,P032,SB/10/479,Purchase from Shree Balaji Tools Distributors - Power tools,5000,388900,0,GL
+L00121,PV-0006,Purchase,2026-10-16,P032,SB/10/479,Purchase from Shree Balaji Tools Distributors - Power tools,1310,70002,0,GL
+L00122,PV-0006,Purchase,2026-10-16,P032,SB/10/479,Purchase from Shree Balaji Tools Distributors - Power tools,2000,0,458902,GL
+L00123,SV-0017,Sales,2026-10-16,P013,STS/26-27/0264,Sales to Hitech City Facilities LLP - Pumps,1100,542564,0,GL
+L00124,SV-0017,Sales,2026-10-16,P013,STS/26-27/0264,Sales to Hitech City Facilities LLP - Pumps,4000,0,459800,GL
+L00125,SV-0017,Sales,2026-10-16,P013,STS/26-27/0264,Sales to Hitech City Facilities LLP - Pumps,2100,0,82764,GL
+L00126,BR-0007,Receipt,2026-10-17,P040,STS/26-27/0223,Received from Warangal Agro Machinery against STS/26-27/0223,1010,317415,0,GL
+L00127,BR-0007,Receipt,2026-10-17,P040,STS/26-27/0223,Received from Warangal Agro Machinery against STS/26-27/0223,1100,0,317415,GL
+L00128,BR-0008,Receipt,2026-10-17,P039,STS/26-27/0224,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0224,1010,447338,0,GL
+L00129,BR-0008,Receipt,2026-10-17,P039,STS/26-27/0224,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0224,1100,0,447338,GL
+L00130,PV-0007,Purchase,2026-10-17,P004,BB/10/332,Purchase from Bharat Bearings Agency - Bearings,5000,459400,0,GL
+L00131,PV-0007,Purchase,2026-10-17,P004,BB/10/332,Purchase from Bharat Bearings Agency - Bearings,1310,82692,0,GL
+L00132,PV-0007,Purchase,2026-10-17,P004,BB/10/332,Purchase from Bharat Bearings Agency - Bearings,2000,0,542092,GL
+L00133,BP-0002,Payment,2026-10-19,P017,KA/09/997,Paid Kolhapur Agro Parts against KA/09/997,2000,465465,0,GL
+L00134,BP-0002,Payment,2026-10-19,P017,KA/09/997,Paid Kolhapur Agro Parts against KA/09/997,1010,0,465465,GL
+L00135,PV-0008,Purchase,2026-10-19,P032,SB/10/604,Purchase from Shree Balaji Tools Distributors - Fasteners,5000,330400,0,GL
+L00136,PV-0008,Purchase,2026-10-19,P032,SB/10/604,Purchase from Shree Balaji Tools Distributors - Fasteners,1310,59472,0,GL
+L00137,PV-0008,Purchase,2026-10-19,P032,SB/10/604,Purchase from Shree Balaji Tools Distributors - Fasteners,2000,0,389872,GL
+L00138,SV-0018,Sales,2026-10-19,P013,STS/26-27/0265,Sales to Hitech City Facilities LLP - Pumps,1100,217946,0,GL
+L00139,SV-0018,Sales,2026-10-19,P013,STS/26-27/0265,Sales to Hitech City Facilities LLP - Pumps,4000,0,184700,GL
+L00140,SV-0018,Sales,2026-10-19,P013,STS/26-27/0265,Sales to Hitech City Facilities LLP - Pumps,2100,0,33246,GL
+L00141,BP-0044,Payment,2026-10-20,P011,GST-SEP,GST for September 2026 paid (GSTR-3B),2110,320000,0,GL
+L00142,BP-0044,Payment,2026-10-20,P011,GST-SEP,GST for September 2026 paid (GSTR-3B),1010,0,320000,GL
+L00143,BR-0025,Receipt,2026-10-20,P002,STS/26-27/0242,Received from Apex Fabricators Pvt Ltd against STS/26-27/0242,1010,376066,0,GL
+L00144,BR-0025,Receipt,2026-10-20,P002,STS/26-27/0242,Received from Apex Fabricators Pvt Ltd against STS/26-27/0242,1100,0,376066,GL
+L00145,SV-0019,Sales,2026-10-20,P030,STS/26-27/0266,Sales to Secunderabad Pump Works - Power tools,1100,618320,0,GL
+L00146,SV-0019,Sales,2026-10-20,P030,STS/26-27/0266,Sales to Secunderabad Pump Works - Power tools,4000,0,524000,GL
+L00147,SV-0019,Sales,2026-10-20,P030,STS/26-27/0266,Sales to Secunderabad Pump Works - Power tools,2100,0,94320,GL
+L00148,BP-0003,Payment,2026-10-21,P020,LH/09/597,Paid Ludhiana Hand Tools Pvt Ltd against LH/09/597,2000,336890,0,GL
+L00149,BP-0003,Payment,2026-10-21,P020,LH/09/597,Paid Ludhiana Hand Tools Pvt Ltd against LH/09/597,1010,0,336890,GL
+L00150,PV-0046,Purchase,2026-10-21,P037,SCM/10/33,Freight outward,6400,58190,0,GL
+L00151,PV-0046,Purchase,2026-10-21,P037,SCM/10/33,Freight outward,1310,10474,0,GL
+L00152,PV-0046,Purchase,2026-10-21,P037,SCM/10/33,Freight outward,2200,0,1164,GL
+L00153,PV-0046,Purchase,2026-10-21,P037,SCM/10/33,Freight outward,2000,0,67500,GL
+L00154,BP-0051,Payment,2026-10-22,P037,SCM/10/31,Paid Swift Cargo Movers Pvt Ltd against SCM/10/31,2000,50900,0,GL
+L00155,BP-0051,Payment,2026-10-22,P037,SCM/10/31,Paid Swift Cargo Movers Pvt Ltd against SCM/10/31,1010,0,50900,GL
+L00156,PV-0064,Purchase,2026-10-22,P014,HER/566,Warehouse electrical repairs,6500,48500,0,GL
+L00157,PV-0064,Purchase,2026-10-22,P014,HER/566,Warehouse electrical repairs,1310,8730,0,GL
+L00158,PV-0064,Purchase,2026-10-22,P014,HER/566,Warehouse electrical repairs,2000,0,57230,GL
+L00159,SV-0020,Sales,2026-10-22,P021,STS/26-27/0267,Sales to Medak Auto Components Pvt Ltd - Pumps,1100,578908,0,GL
+L00160,SV-0020,Sales,2026-10-22,P021,STS/26-27/0267,Sales to Medak Auto Components Pvt Ltd - Pumps,4000,0,490600,GL
+L00161,SV-0020,Sales,2026-10-22,P021,STS/26-27/0267,Sales to Medak Auto Components Pvt Ltd - Pumps,2100,0,88308,GL
+L00162,SV-0021,Sales,2026-10-22,P005,STS/26-27/0268,Sales to Bidar Steel Structures - Fasteners,1100,605458,0,GL
+L00163,SV-0021,Sales,2026-10-22,P005,STS/26-27/0268,Sales to Bidar Steel Structures - Fasteners,4000,0,513100,GL
+L00164,SV-0021,Sales,2026-10-22,P005,STS/26-27/0268,Sales to Bidar Steel Structures - Fasteners,2100,0,92358,GL
+L00165,PV-0009,Purchase,2026-10-23,P008,DR/10/134,Purchase from Deccan Rubber Products - Rubber goods,5000,434000,0,GL
+L00166,PV-0009,Purchase,2026-10-23,P008,DR/10/134,Purchase from Deccan Rubber Products - Rubber goods,1310,78120,0,GL
+L00167,PV-0009,Purchase,2026-10-23,P008,DR/10/134,Purchase from Deccan Rubber Products - Rubber goods,2000,0,512120,GL
+L00168,SV-0022,Sales,2026-10-23,P012,STS/26-27/0269,Sales to Godavari Engineering Works - Rubber goods,1100,492532,0,GL
+L00169,SV-0022,Sales,2026-10-23,P012,STS/26-27/0269,Sales to Godavari Engineering Works - Rubber goods,4000,0,417400,GL
+L00170,SV-0022,Sales,2026-10-23,P012,STS/26-27/0269,Sales to Godavari Engineering Works - Rubber goods,2100,0,75132,GL
+L00171,BP-0011,Payment,2026-10-24,P004,BB/09/515,Paid Bharat Bearings Agency against BB/09/515,2000,602508,0,GL
+L00172,BP-0011,Payment,2026-10-24,P004,BB/09/515,Paid Bharat Bearings Agency against BB/09/515,1010,0,602508,GL
+L00173,BR-0005,Receipt,2026-10-24,P006,STS/26-27/0221,Received from Chennai Conveyor Systems Pvt Ltd against STS/26-27/0221 (TDS u/s 194Q Rs 486),1010,573584,0,GL
+L00174,BR-0005,Receipt,2026-10-24,P006,STS/26-27/0221,Received from Chennai Conveyor Systems Pvt Ltd against STS/26-27/0221 (TDS u/s 194Q Rs 486),1320,486,0,GL
+L00175,BR-0005,Receipt,2026-10-24,P006,STS/26-27/0221,Received from Chennai Conveyor Systems Pvt Ltd against STS/26-27/0221 (TDS u/s 194Q Rs 486),1100,0,574070,GL
+L00176,PV-0010,Purchase,2026-10-24,P020,LH/10/812,Purchase from Ludhiana Hand Tools Pvt Ltd - Power tools,5000,246900,0,GL
+L00177,PV-0010,Purchase,2026-10-24,P020,LH/10/812,Purchase from Ludhiana Hand Tools Pvt Ltd - Power tools,1310,44442,0,GL
+L00178,PV-0010,Purchase,2026-10-24,P020,LH/10/812,Purchase from Ludhiana Hand Tools Pvt Ltd - Power tools,2000,0,291342,GL
+L00179,SV-0023,Sales,2026-10-24,P039,STS/26-27/0270,Sales to Vizag Marine Services Pvt Ltd - Rubber goods,1100,392468,0,GL
+L00180,SV-0023,Sales,2026-10-24,P039,STS/26-27/0270,Sales to Vizag Marine Services Pvt Ltd - Rubber goods,4000,0,332600,GL
+L00181,SV-0023,Sales,2026-10-24,P039,STS/26-27/0270,Sales to Vizag Marine Services Pvt Ltd - Rubber goods,2100,0,59868,GL
+L00182,BR-0013,Receipt,2026-10-26,P005,STS/26-27/0230,Received from Bidar Steel Structures against STS/26-27/0230,1010,476248,0,GL
+L00183,BR-0013,Receipt,2026-10-26,P005,STS/26-27/0230,Received from Bidar Steel Structures against STS/26-27/0230,1100,0,476248,GL
+L00184,BR-0018,Receipt,2026-10-26,P023,STS/26-27/0235,Received from Nalgonda Precision Castings Pvt Ltd against STS/26-27/0235,1010,497960,0,GL
+L00185,BR-0018,Receipt,2026-10-26,P023,STS/26-27/0235,Received from Nalgonda Precision Castings Pvt Ltd against STS/26-27/0235,1100,0,497960,GL
+L00186,BP-0006,Payment,2026-10-27,P020,LH/09/262,Paid Ludhiana Hand Tools Pvt Ltd against LH/09/262,2000,641920,0,GL
+L00187,BP-0006,Payment,2026-10-27,P020,LH/09/262,Paid Ludhiana Hand Tools Pvt Ltd against LH/09/262,1010,0,641920,GL
+L00188,BP-0052,Payment,2026-10-27,P037,SCM/10/32,Paid Swift Cargo Movers Pvt Ltd against SCM/10/32,2000,52014,0,GL
+L00189,BP-0052,Payment,2026-10-27,P037,SCM/10/32,Paid Swift Cargo Movers Pvt Ltd against SCM/10/32,1010,0,52014,GL
+L00190,CP-0001,Cash Payment,2026-10-27,P025,PCV-10-1,Local conveyance,6900,2980,0,GL
+L00191,CP-0001,Cash Payment,2026-10-27,P025,PCV-10-1,Local conveyance,1000,0,2980,GL
+L00192,CP-0003,Cash Payment,2026-10-27,P025,PCV-10-3,Printer cartridges,6900,4410,0,GL
+L00193,CP-0003,Cash Payment,2026-10-27,P025,PCV-10-3,Printer cartridges,1000,0,4410,GL
+L00194,PV-0047,Purchase,2026-10-27,P037,SCM/10/34,Freight outward,6400,54690,0,GL
+L00195,PV-0047,Purchase,2026-10-27,P037,SCM/10/34,Freight outward,1310,9844,0,GL
+L00196,PV-0047,Purchase,2026-10-27,P037,SCM/10/34,Freight outward,2200,0,1094,GL
+L00197,PV-0047,Purchase,2026-10-27,P037,SCM/10/34,Freight outward,2000,0,63440,GL
+L00198,SV-0024,Sales,2026-10-27,P021,STS/26-27/0271,Sales to Medak Auto Components Pvt Ltd - Bearings,1100,561326,0,GL
+L00199,SV-0024,Sales,2026-10-27,P021,STS/26-27/0271,Sales to Medak Auto Components Pvt Ltd - Bearings,4000,0,475700,GL
+L00200,SV-0024,Sales,2026-10-27,P021,STS/26-27/0271,Sales to Medak Auto Components Pvt Ltd - Bearings,2100,0,85626,GL
+L00201,SV-0025,Sales,2026-10-27,P023,STS/26-27/0272,Sales to Nalgonda Precision Castings Pvt Ltd - Valves,1100,412292,0,GL
+L00202,SV-0025,Sales,2026-10-27,P023,STS/26-27/0272,Sales to Nalgonda Precision Castings Pvt Ltd - Valves,4000,0,349400,GL
+L00203,SV-0025,Sales,2026-10-27,P023,STS/26-27/0272,Sales to Nalgonda Precision Castings Pvt Ltd - Valves,2100,0,62892,GL
+L00204,BR-0022,Receipt,2026-10-28,P013,STS/26-27/0239,Received from Hitech City Facilities LLP against STS/26-27/0239,1010,546694,0,GL
+L00205,BR-0022,Receipt,2026-10-28,P013,STS/26-27/0239,Received from Hitech City Facilities LLP against STS/26-27/0239,1100,0,546694,GL
+L00206,BP-0005,Payment,2026-10-29,P017,KA/09/125,Paid Kolhapur Agro Parts against KA/09/125,2000,195405,0,GL
+L00207,BP-0005,Payment,2026-10-29,P017,KA/09/125,Paid Kolhapur Agro Parts against KA/09/125,1010,0,195405,GL
+L00208,BR-0012,Receipt,2026-10-29,P040,STS/26-27/0229,Received from Warangal Agro Machinery against STS/26-27/0229,1010,515235,0,GL
+L00209,BR-0012,Receipt,2026-10-29,P040,STS/26-27/0229,Received from Warangal Agro Machinery against STS/26-27/0229,1100,0,515235,GL
+L00210,BP-0008,Payment,2026-10-30,P020,LH/09/603,Paid Ludhiana Hand Tools Pvt Ltd against LH/09/603,2000,349634,0,GL
+L00211,BP-0008,Payment,2026-10-30,P020,LH/09/603,Paid Ludhiana Hand Tools Pvt Ltd against LH/09/603,1010,0,349634,GL
+L00212,BP-0009,Payment,2026-10-30,P007,CP/09/797,Paid Coimbatore Pump Industries Pvt Ltd against CP/09/797,2000,252284,0,GL
+L00213,BP-0009,Payment,2026-10-30,P007,CP/09/797,Paid Coimbatore Pump Industries Pvt Ltd against CP/09/797,1010,0,252284,GL
+L00214,BP-0012,Payment,2026-10-30,P008,DR/09/409,Paid Deccan Rubber Products against DR/09/409,2000,522740,0,GL
+L00215,BP-0012,Payment,2026-10-30,P008,DR/09/409,Paid Deccan Rubber Products against DR/09/409,1010,0,522740,GL
+L00216,BR-0006,Receipt,2026-10-30,P021,STS/26-27/0222,Received from Medak Auto Components Pvt Ltd against STS/26-27/0222 (TDS u/s 194Q Rs 404),1010,476788,0,GL
+L00217,BR-0006,Receipt,2026-10-30,P021,STS/26-27/0222,Received from Medak Auto Components Pvt Ltd against STS/26-27/0222 (TDS u/s 194Q Rs 404),1320,404,0,GL
+L00218,BR-0006,Receipt,2026-10-30,P021,STS/26-27/0222,Received from Medak Auto Components Pvt Ltd against STS/26-27/0222 (TDS u/s 194Q Rs 404),1100,0,477192,GL
+L00219,PV-0011,Purchase,2026-10-30,P008,DR/10/446,Purchase from Deccan Rubber Products - Rubber goods,5000,556000,0,GL
+L00220,PV-0011,Purchase,2026-10-30,P008,DR/10/446,Purchase from Deccan Rubber Products - Rubber goods,1310,100080,0,GL
+L00221,PV-0011,Purchase,2026-10-30,P008,DR/10/446,Purchase from Deccan Rubber Products - Rubber goods,2000,0,656080,GL
+L00222,SV-0026,Sales,2026-10-30,P039,STS/26-27/0273,Sales to Vizag Marine Services Pvt Ltd - Pumps,1100,421378,0,GL
+L00223,SV-0026,Sales,2026-10-30,P039,STS/26-27/0273,Sales to Vizag Marine Services Pvt Ltd - Pumps,4000,0,357100,GL
+L00224,SV-0026,Sales,2026-10-30,P039,STS/26-27/0273,Sales to Vizag Marine Services Pvt Ltd - Pumps,2100,0,64278,GL
+L00225,SV-0027,Sales,2026-10-30,P021,STS/26-27/0274,Sales to Medak Auto Components Pvt Ltd - Fasteners,1100,285206,0,GL
+L00226,SV-0027,Sales,2026-10-30,P021,STS/26-27/0274,Sales to Medak Auto Components Pvt Ltd - Fasteners,4000,0,241700,GL
+L00227,SV-0027,Sales,2026-10-30,P021,STS/26-27/0274,Sales to Medak Auto Components Pvt Ltd - Fasteners,2100,0,43506,GL
+L00228,BP-0055,Payment,2026-10-31,,BC-10,Bank charges,6600,590,0,GL
+L00229,BP-0055,Payment,2026-10-31,,BC-10,Bank charges,1010,0,590,GL
+L00230,BP-0056,Payment,2026-10-31,P003,EMI-10,Term loan EMI Oct-26,2500,100000,0,GL
+L00231,BP-0056,Payment,2026-10-31,P003,EMI-10,Term loan EMI Oct-26,6800,27500,0,GL
+L00232,BP-0056,Payment,2026-10-31,P003,EMI-10,Term loan EMI Oct-26,1010,0,127500,GL
+L00233,BR-0010,Receipt,2026-10-31,P026,STS/26-27/0226,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0226,1010,352584,0,GL
+L00234,BR-0010,Receipt,2026-10-31,P026,STS/26-27/0226,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0226,1100,0,352584,GL
+L00235,JV-0001,Journal,2026-10-31,P009,SAL-OCT,Salaries for October 2026 - payroll JV,6000,520000,0,GL
+L00236,JV-0001,Journal,2026-10-31,P009,SAL-OCT,Salaries for October 2026 - payroll JV,2200,0,38000,GL
+L00237,JV-0001,Journal,2026-10-31,P009,SAL-OCT,Salaries for October 2026 - payroll JV,2300,0,482000,GL
+L00238,JV-0003,Journal,2026-10-31,,GST-10,GST set-off for Oct-26,2100,1702223,0,GL
+L00239,JV-0003,Journal,2026-10-31,,GST-10,GST set-off for Oct-26,1310,0,749085,GL
+L00240,JV-0003,Journal,2026-10-31,,GST-10,GST set-off for Oct-26,2110,0,953138,GL
+L00241,PV-0041,Purchase,2026-10-31,P029,RA/OCT/26,Accounting & tax retainer Oct-26,6300,30000,0,GL
+L00242,PV-0041,Purchase,2026-10-31,P029,RA/OCT/26,Accounting & tax retainer Oct-26,1310,5400,0,GL
+L00243,PV-0041,Purchase,2026-10-31,P029,RA/OCT/26,Accounting & tax retainer Oct-26,2200,0,3000,GL
+L00244,PV-0041,Purchase,2026-10-31,P029,RA/OCT/26,Accounting & tax retainer Oct-26,2000,0,32400,GL
+L00245,PV-0042,Purchase,2026-10-31,P016,KRK/OCT,Sales commission Oct-26,6950,40000,0,GL
+L00246,PV-0042,Purchase,2026-10-31,P016,KRK/OCT,Sales commission Oct-26,2200,0,800,GL
+L00247,PV-0042,Purchase,2026-10-31,P016,KRK/OCT,Sales commission Oct-26,2000,0,39200,GL
+L00248,PV-0043,Purchase,2026-10-31,P001,AC/OCT/26,Staff lunch Oct-26,6910,25000,0,GL
+L00249,PV-0043,Purchase,2026-10-31,P001,AC/OCT/26,Staff lunch Oct-26,1310,1250,0,GL
+L00250,PV-0043,Purchase,2026-10-31,P001,AC/OCT/26,Staff lunch Oct-26,2000,0,26250,GL
+L00251,BP-0057,Payment,2026-11-01,P033,SLE/RENT/11,Warehouse rent Nov-26,6100,150000,0,GL
+L00252,BP-0057,Payment,2026-11-01,P033,SLE/RENT/11,Warehouse rent Nov-26,1310,27000,0,GL
+L00253,BP-0057,Payment,2026-11-01,P033,SLE/RENT/11,Warehouse rent Nov-26,2200,0,15000,GL
+L00254,BP-0057,Payment,2026-11-01,P033,SLE/RENT/11,Warehouse rent Nov-26,1010,0,162000,GL
+L00255,BP-0058,Payment,2026-11-01,P009,SAL-OCT,Salaries for October 2026 paid,2300,482000,0,GL
+L00256,BP-0058,Payment,2026-11-01,P009,SAL-OCT,Salaries for October 2026 paid,1010,0,482000,GL
+L00257,BP-0013,Payment,2026-11-02,P032,SB/09/844,Paid Shree Balaji Tools Distributors against SB/09/844,2000,574424,0,GL
+L00258,BP-0013,Payment,2026-11-02,P032,SB/09/844,Paid Shree Balaji Tools Distributors against SB/09/844,1010,0,574424,GL
+L00259,BP-0038,Payment,2026-11-02,P032,SB/09/844,Paid Shree Balaji Tools Distributors against SB/09/844,2000,574424,0,GL
+L00260,BP-0038,Payment,2026-11-02,P032,SB/09/844,Paid Shree Balaji Tools Distributors against SB/09/844,1010,0,574424,GL
+L00261,CV-0002,Contra,2026-11-02,,PC-11,Cash withdrawn for petty cash,1000,20000,0,GL
+L00262,CV-0002,Contra,2026-11-02,,PC-11,Cash withdrawn for petty cash,1010,0,20000,GL
+L00263,SV-0028,Sales,2026-11-02,P012,STS/26-27/0275,Sales to Godavari Engineering Works - Rubber goods,1100,331698,0,GL
+L00264,SV-0028,Sales,2026-11-02,P012,STS/26-27/0275,Sales to Godavari Engineering Works - Rubber goods,4000,0,281100,GL
+L00265,SV-0028,Sales,2026-11-02,P012,STS/26-27/0275,Sales to Godavari Engineering Works - Rubber goods,2100,0,50598,GL
+L00266,BR-0019,Receipt,2026-11-03,P012,STS/26-27/0236,Received from Godavari Engineering Works against STS/26-27/0236,1010,361434,0,GL
+L00267,BR-0019,Receipt,2026-11-03,P012,STS/26-27/0236,Received from Godavari Engineering Works against STS/26-27/0236,1100,0,361434,GL
+L00268,PV-0051,Purchase,2026-11-03,P037,SCM/11/31,Freight outward,6400,45800,0,GL
+L00269,PV-0051,Purchase,2026-11-03,P037,SCM/11/31,Freight outward,1310,8244,0,GL
+L00270,PV-0051,Purchase,2026-11-03,P037,SCM/11/31,Freight outward,2200,0,916,GL
+L00271,PV-0051,Purchase,2026-11-03,P037,SCM/11/31,Freight outward,2000,0,53128,GL
+L00272,SV-0029,Sales,2026-11-03,P021,STS/26-27/0276,Sales to Medak Auto Components Pvt Ltd - Rubber goods,1100,638380,0,GL
+L00273,SV-0029,Sales,2026-11-03,P021,STS/26-27/0276,Sales to Medak Auto Components Pvt Ltd - Rubber goods,4000,0,541000,GL
+L00274,SV-0029,Sales,2026-11-03,P021,STS/26-27/0276,Sales to Medak Auto Components Pvt Ltd - Rubber goods,2100,0,97380,GL
+L00275,BR-0033,Receipt,2026-11-04,P013,STS/26-27/0250,Received from Hitech City Facilities LLP against STS/26-27/0250,1010,345268,0,GL
+L00276,BR-0033,Receipt,2026-11-04,P013,STS/26-27/0250,Received from Hitech City Facilities LLP against STS/26-27/0250,1100,0,345268,GL
+L00277,BR-0034,Receipt,2026-11-04,P013,STS/26-27/0251,Received from Hitech City Facilities LLP against STS/26-27/0251,1010,561680,0,GL
+L00278,BR-0034,Receipt,2026-11-04,P013,STS/26-27/0251,Received from Hitech City Facilities LLP against STS/26-27/0251,1100,0,561680,GL
+L00279,SV-0030,Sales,2026-11-04,P012,STS/26-27/0277,Sales to Godavari Engineering Works - Power tools,1100,228448,0,GL
+L00280,SV-0030,Sales,2026-11-04,P012,STS/26-27/0277,Sales to Godavari Engineering Works - Power tools,4000,0,193600,GL
+L00281,SV-0030,Sales,2026-11-04,P012,STS/26-27/0277,Sales to Godavari Engineering Works - Power tools,2100,0,34848,GL
+L00282,BP-0014,Payment,2026-11-05,P032,SB/10/183,Paid Shree Balaji Tools Distributors against SB/10/183,2000,322140,0,GL
+L00283,BP-0014,Payment,2026-11-05,P032,SB/10/183,Paid Shree Balaji Tools Distributors against SB/10/183,1010,0,322140,GL
+L00284,BP-0048,Payment,2026-11-05,P016,KRK/OCT,Paid K. Ravi Kumar (Sales Agent) against KRK/OCT,2000,39200,0,GL
+L00285,BP-0048,Payment,2026-11-05,P016,KRK/OCT,Paid K. Ravi Kumar (Sales Agent) against KRK/OCT,1010,0,39200,GL
+L00286,BP-0053,Payment,2026-11-05,P037,SCM/10/33,Paid Swift Cargo Movers Pvt Ltd against SCM/10/33,2000,67500,0,GL
+L00287,BP-0053,Payment,2026-11-05,P037,SCM/10/33,Paid Swift Cargo Movers Pvt Ltd against SCM/10/33,1010,0,67500,GL
+L00288,BR-0011,Receipt,2026-11-05,P026,STS/26-27/0228,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0228,1010,444034,0,GL
+L00289,BR-0011,Receipt,2026-11-05,P026,STS/26-27/0228,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0228,1100,0,444034,GL
+L00290,PV-0012,Purchase,2026-11-05,P017,KA/11/835,Purchase from Kolhapur Agro Parts - Agricultural machinery parts,5000,370100,0,GL
+L00291,PV-0012,Purchase,2026-11-05,P017,KA/11/835,Purchase from Kolhapur Agro Parts - Agricultural machinery parts,1310,18505,0,GL
+L00292,PV-0012,Purchase,2026-11-05,P017,KA/11/835,Purchase from Kolhapur Agro Parts - Agricultural machinery parts,2000,0,388605,GL
+L00293,SV-0031,Sales,2026-11-05,P040,STS/26-27/0278,Sales to Warangal Agro Machinery - Agricultural machinery parts,1100,276885,0,GL
+L00294,SV-0031,Sales,2026-11-05,P040,STS/26-27/0278,Sales to Warangal Agro Machinery - Agricultural machinery parts,4000,0,263700,GL
+L00295,SV-0031,Sales,2026-11-05,P040,STS/26-27/0278,Sales to Warangal Agro Machinery - Agricultural machinery parts,2100,0,13185,GL
+L00296,SV-0032,Sales,2026-11-05,P040,STS/26-27/0279,Sales to Warangal Agro Machinery - Agricultural machinery parts,1100,575085,0,GL
+L00297,SV-0032,Sales,2026-11-05,P040,STS/26-27/0279,Sales to Warangal Agro Machinery - Agricultural machinery parts,4000,0,547700,GL
+L00298,SV-0032,Sales,2026-11-05,P040,STS/26-27/0279,Sales to Warangal Agro Machinery - Agricultural machinery parts,2100,0,27385,GL
+L00299,BP-0084,Payment,2026-11-06,P014,HER/566,Paid Hyderabad Electricals & Repairs against HER/566,2000,54044,0,GL
+L00300,BP-0084,Payment,2026-11-06,P014,HER/566,Paid Hyderabad Electricals & Repairs against HER/566,1010,0,54044,GL
+L00301,BR-0035,Receipt,2026-11-06,P023,STS/26-27/0252,Received from Nalgonda Precision Castings Pvt Ltd against STS/26-27/0252,1010,467634,0,GL
+L00302,BR-0035,Receipt,2026-11-06,P023,STS/26-27/0252,Received from Nalgonda Precision Castings Pvt Ltd against STS/26-27/0252,1100,0,467634,GL
+L00303,CP-0006,Cash Payment,2026-11-06,P025,PCV-11-3,Courier charges,6900,3850,0,GL
+L00304,CP-0006,Cash Payment,2026-11-06,P025,PCV-11-3,Courier charges,1000,0,3850,GL
+L00305,PV-0013,Purchase,2026-11-06,P032,SB/11/530,Purchase from Shree Balaji Tools Distributors - Power tools,5000,217000,0,GL
+L00306,PV-0013,Purchase,2026-11-06,P032,SB/11/530,Purchase from Shree Balaji Tools Distributors - Power tools,1310,39060,0,GL
+L00307,PV-0013,Purchase,2026-11-06,P032,SB/11/530,Purchase from Shree Balaji Tools Distributors - Power tools,2000,0,256060,GL
+L00308,BP-0016,Payment,2026-11-07,P024,NV/10/661,Paid Nashik Valve Works against NV/10/661,2000,344914,0,GL
+L00309,BP-0016,Payment,2026-11-07,P024,NV/10/661,Paid Nashik Valve Works against NV/10/661,1010,0,344914,GL
+L00310,BP-0049,Payment,2026-11-07,P001,AC/OCT/26,Paid Annapurna Caterers against AC/OCT/26,2000,26250,0,GL
+L00311,BP-0049,Payment,2026-11-07,P001,AC/OCT/26,Paid Annapurna Caterers against AC/OCT/26,1010,0,26250,GL
+L00312,BP-0069,Payment,2026-11-07,P015,CHL-10,TDS for October 2026 deposited (Challan 281),2200,60833,0,GL
+L00313,BP-0069,Payment,2026-11-07,P015,CHL-10,TDS for October 2026 deposited (Challan 281),1010,0,60833,GL
+L00314,PV-0014,Purchase,2026-11-07,P020,LH/11/471,Purchase from Ludhiana Hand Tools Pvt Ltd - Power tools,5000,565000,0,GL
+L00315,PV-0014,Purchase,2026-11-07,P020,LH/11/471,Purchase from Ludhiana Hand Tools Pvt Ltd - Power tools,1310,101700,0,GL
+L00316,PV-0014,Purchase,2026-11-07,P020,LH/11/471,Purchase from Ludhiana Hand Tools Pvt Ltd - Power tools,2000,0,666700,GL
+L00317,BP-0070,Payment,2026-11-08,P035,ELEC-10,Electricity bill Oct-26,6200,46100,0,GL
+L00318,BP-0070,Payment,2026-11-08,P035,ELEC-10,Electricity bill Oct-26,1010,0,46100,GL
+L00319,BR-0014,Receipt,2026-11-09,P021,STS/26-27/0231,Received from Medak Auto Components Pvt Ltd against STS/26-27/0231 (TDS u/s 194Q Rs 285),1010,335661,0,GL
+L00320,BR-0014,Receipt,2026-11-09,P021,STS/26-27/0231,Received from Medak Auto Components Pvt Ltd against STS/26-27/0231 (TDS u/s 194Q Rs 285),1320,285,0,GL
+L00321,BR-0014,Receipt,2026-11-09,P021,STS/26-27/0231,Received from Medak Auto Components Pvt Ltd against STS/26-27/0231 (TDS u/s 194Q Rs 285),1100,0,335946,GL
+L00322,BR-0015,Receipt,2026-11-09,P026,STS/26-27/0232,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0232,1010,265028,0,GL
+L00323,BR-0015,Receipt,2026-11-09,P026,STS/26-27/0232,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0232,1100,0,265028,GL
+L00324,BR-0032,Receipt,2026-11-09,P023,STS/26-27/0249,Received from Nalgonda Precision Castings Pvt Ltd against STS/26-27/0249,1010,566046,0,GL
+L00325,BR-0032,Receipt,2026-11-09,P023,STS/26-27/0249,Received from Nalgonda Precision Castings Pvt Ltd against STS/26-27/0249,1100,0,566046,GL
+L00326,PV-0015,Purchase,2026-11-09,P007,CP/11/798,Purchase from Coimbatore Pump Industries Pvt Ltd - Pumps,5000,282300,0,GL
+L00327,PV-0015,Purchase,2026-11-09,P007,CP/11/798,Purchase from Coimbatore Pump Industries Pvt Ltd - Pumps,1310,50814,0,GL
+L00328,PV-0015,Purchase,2026-11-09,P007,CP/11/798,Purchase from Coimbatore Pump Industries Pvt Ltd - Pumps,2000,0,333114,GL
+L00329,SV-0033,Sales,2026-11-09,P021,STS/26-27/0280,Sales to Medak Auto Components Pvt Ltd - Valves,1100,515660,0,GL
+L00330,SV-0033,Sales,2026-11-09,P021,STS/26-27/0280,Sales to Medak Auto Components Pvt Ltd - Valves,4000,0,437000,GL
+L00331,SV-0033,Sales,2026-11-09,P021,STS/26-27/0280,Sales to Medak Auto Components Pvt Ltd - Valves,2100,0,78660,GL
+L00332,BP-0047,Payment,2026-11-10,P029,RA/OCT/26,"Paid Rao & Associates, Chartered Accountants against RA/OCT/26",2000,32400,0,GL
+L00333,BP-0047,Payment,2026-11-10,P029,RA/OCT/26,"Paid Rao & Associates, Chartered Accountants against RA/OCT/26",1010,0,32400,GL
+L00334,BP-0062,Payment,2026-11-10,P010,FN/11/26,Broadband charges,6940,3500,0,GL
+L00335,BP-0062,Payment,2026-11-10,P010,FN/11/26,Broadband charges,1310,630,0,GL
+L00336,BP-0062,Payment,2026-11-10,P010,FN/11/26,Broadband charges,1010,0,4130,GL
+L00337,BR-0021,Receipt,2026-11-10,P039,STS/26-27/0238,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0238,1010,556488,0,GL
+L00338,BR-0021,Receipt,2026-11-10,P039,STS/26-27/0238,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0238,1100,0,556488,GL
+L00339,BR-0047,Receipt,2026-11-10,P013,STS/26-27/0264,Received from Hitech City Facilities LLP against STS/26-27/0264,1010,542564,0,GL
+L00340,BR-0047,Receipt,2026-11-10,P013,STS/26-27/0264,Received from Hitech City Facilities LLP against STS/26-27/0264,1100,0,542564,GL
+L00341,PV-0052,Purchase,2026-11-10,P037,SCM/11/32,Freight outward,6400,53990,0,GL
+L00342,PV-0052,Purchase,2026-11-10,P037,SCM/11/32,Freight outward,1310,9718,0,GL
+L00343,PV-0052,Purchase,2026-11-10,P037,SCM/11/32,Freight outward,2200,0,1080,GL
+L00344,PV-0052,Purchase,2026-11-10,P037,SCM/11/32,Freight outward,2000,0,62628,GL
+L00345,SV-0034,Sales,2026-11-10,P030,STS/26-27/0281,Sales to Secunderabad Pump Works - Pumps,1100,249806,0,GL
+L00346,SV-0034,Sales,2026-11-10,P030,STS/26-27/0281,Sales to Secunderabad Pump Works - Pumps,4000,0,211700,GL
+L00347,SV-0034,Sales,2026-11-10,P030,STS/26-27/0281,Sales to Secunderabad Pump Works - Pumps,2100,0,38106,GL
+L00348,BP-0017,Payment,2026-11-11,P024,NV/10/783,Paid Nashik Valve Works against NV/10/783,2000,331934,0,GL
+L00349,BP-0017,Payment,2026-11-11,P024,NV/10/783,Paid Nashik Valve Works against NV/10/783,1010,0,331934,GL
+L00350,BP-0054,Payment,2026-11-11,P037,SCM/10/34,Paid Swift Cargo Movers Pvt Ltd against SCM/10/34,2000,63440,0,GL
+L00351,BP-0054,Payment,2026-11-11,P037,SCM/10/34,Paid Swift Cargo Movers Pvt Ltd against SCM/10/34,1010,0,63440,GL
+L00352,PV-0016,Purchase,2026-11-11,P032,SB/11/505,Purchase from Shree Balaji Tools Distributors - Fasteners,5000,578500,0,GL
+L00353,PV-0016,Purchase,2026-11-11,P032,SB/11/505,Purchase from Shree Balaji Tools Distributors - Fasteners,1310,104130,0,GL
+L00354,PV-0016,Purchase,2026-11-11,P032,SB/11/505,Purchase from Shree Balaji Tools Distributors - Fasteners,2000,0,682630,GL
+L00355,SV-0035,Sales,2026-11-11,P013,STS/26-27/0282,Sales to Hitech City Facilities LLP - Bearings,1100,428694,0,GL
+L00356,SV-0035,Sales,2026-11-11,P013,STS/26-27/0282,Sales to Hitech City Facilities LLP - Bearings,4000,0,363300,GL
+L00357,SV-0035,Sales,2026-11-11,P013,STS/26-27/0282,Sales to Hitech City Facilities LLP - Bearings,2100,0,65394,GL
+L00358,SV-0036,Sales,2026-11-11,P012,STS/26-27/0283,Sales to Godavari Engineering Works - Power tools,1100,566164,0,GL
+L00359,SV-0036,Sales,2026-11-11,P012,STS/26-27/0283,Sales to Godavari Engineering Works - Power tools,4000,0,479800,GL
+L00360,SV-0036,Sales,2026-11-11,P012,STS/26-27/0283,Sales to Godavari Engineering Works - Power tools,2100,0,86364,GL
+L00361,PV-0017,Purchase,2026-11-12,P004,BB/11/302,Purchase from Bharat Bearings Agency - Bearings,5000,437800,0,GL
+L00362,PV-0017,Purchase,2026-11-12,P004,BB/11/302,Purchase from Bharat Bearings Agency - Bearings,1310,78804,0,GL
+L00363,PV-0017,Purchase,2026-11-12,P004,BB/11/302,Purchase from Bharat Bearings Agency - Bearings,2000,0,516604,GL
+L00364,PV-0063,Purchase,2026-11-12,P034,SM/2026/14,Inventory process consultancy,6300,75000,0,GL
+L00365,PV-0063,Purchase,2026-11-12,P034,SM/2026/14,Inventory process consultancy,2000,0,75000,GL
+L00366,BR-0023,Receipt,2026-11-13,P018,STS/26-27/0240,Received from Kurnool Power Equipments against STS/26-27/0240,1010,376656,0,GL
+L00367,BR-0023,Receipt,2026-11-13,P018,STS/26-27/0240,Received from Kurnool Power Equipments against STS/26-27/0240,1100,0,376656,GL
+L00368,CP-0005,Cash Payment,2026-11-13,P025,PCV-11-2,Printer cartridges,6900,3760,0,GL
+L00369,CP-0005,Cash Payment,2026-11-13,P025,PCV-11-2,Printer cartridges,1000,0,3760,GL
+L00370,SV-0037,Sales,2026-11-13,P006,STS/26-27/0284,Sales to Chennai Conveyor Systems Pvt Ltd - Pumps,1100,642274,0,GL
+L00371,SV-0037,Sales,2026-11-13,P006,STS/26-27/0284,Sales to Chennai Conveyor Systems Pvt Ltd - Pumps,4000,0,544300,GL
+L00372,SV-0037,Sales,2026-11-13,P006,STS/26-27/0284,Sales to Chennai Conveyor Systems Pvt Ltd - Pumps,2100,0,97974,GL
+L00373,BP-0018,Payment,2026-11-15,P008,DR/10/534,Paid Deccan Rubber Products against DR/10/534,2000,329692,0,GL
+L00374,BP-0018,Payment,2026-11-15,P008,DR/10/534,Paid Deccan Rubber Products against DR/10/534,1010,0,329692,GL
+L00375,BP-0081,Payment,2026-11-15,P019,LCS/INV/2291,Accounting software - annual subscription (15 Nov 26 - 14 Nov 27),6930,60000,0,GL
+L00376,BP-0081,Payment,2026-11-15,P019,LCS/INV/2291,Accounting software - annual subscription (15 Nov 26 - 14 Nov 27),1310,10800,0,GL
+L00377,BP-0081,Payment,2026-11-15,P019,LCS/INV/2291,Accounting software - annual subscription (15 Nov 26 - 14 Nov 27),1010,0,70800,GL
+L00378,BP-0019,Payment,2026-11-16,P032,SB/10/479,Paid Shree Balaji Tools Distributors against SB/10/479,2000,458902,0,GL
+L00379,BP-0019,Payment,2026-11-16,P032,SB/10/479,Paid Shree Balaji Tools Distributors against SB/10/479,1010,0,458902,GL
+L00380,PV-0018,Purchase,2026-11-16,P028,RF/11/517,Purchase from Rajkot Fasteners Co - Fasteners,5000,352700,0,GL
+L00381,PV-0018,Purchase,2026-11-16,P028,RF/11/517,Purchase from Rajkot Fasteners Co - Fasteners,1310,63486,0,GL
+L00382,PV-0018,Purchase,2026-11-16,P028,RF/11/517,Purchase from Rajkot Fasteners Co - Fasteners,2000,0,416186,GL
+L00383,PV-0019,Purchase,2026-11-16,P004,BB/11/916,Purchase from Bharat Bearings Agency - Bearings,5000,564200,0,GL
+L00384,PV-0019,Purchase,2026-11-16,P004,BB/11/916,Purchase from Bharat Bearings Agency - Bearings,1310,101556,0,GL
+L00385,PV-0019,Purchase,2026-11-16,P004,BB/11/916,Purchase from Bharat Bearings Agency - Bearings,2000,0,665756,GL
+L00386,SV-0038,Sales,2026-11-16,P026,STS/26-27/0285,Sales to Pune Hydraulics Pvt Ltd - Pumps,1100,547284,0,GL
+L00387,SV-0038,Sales,2026-11-16,P026,STS/26-27/0285,Sales to Pune Hydraulics Pvt Ltd - Pumps,4000,0,463800,GL
+L00388,SV-0038,Sales,2026-11-16,P026,STS/26-27/0285,Sales to Pune Hydraulics Pvt Ltd - Pumps,2100,0,83484,GL
+L00389,PV-0020,Purchase,2026-11-17,P032,SB/11/399,Purchase from Shree Balaji Tools Distributors - Fasteners,5000,354500,0,GL
+L00390,PV-0020,Purchase,2026-11-17,P032,SB/11/399,Purchase from Shree Balaji Tools Distributors - Fasteners,1310,63810,0,GL
+L00391,PV-0020,Purchase,2026-11-17,P032,SB/11/399,Purchase from Shree Balaji Tools Distributors - Fasteners,2000,0,418310,GL
+L00392,SV-0039,Sales,2026-11-17,P005,STS/26-27/0286,Sales to Bidar Steel Structures - Power tools,1100,529702,0,GL
+L00393,SV-0039,Sales,2026-11-17,P005,STS/26-27/0286,Sales to Bidar Steel Structures - Power tools,4000,0,448900,GL
+L00394,SV-0039,Sales,2026-11-17,P005,STS/26-27/0286,Sales to Bidar Steel Structures - Power tools,2100,0,80802,GL
+L00395,BP-0020,Payment,2026-11-18,P004,BB/10/332,Paid Bharat Bearings Agency against BB/10/332,2000,542092,0,GL
+L00396,BP-0020,Payment,2026-11-18,P004,BB/10/332,Paid Bharat Bearings Agency against BB/10/332,1010,0,542092,GL
+L00397,BP-0021,Payment,2026-11-18,P032,SB/10/604,Paid Shree Balaji Tools Distributors against SB/10/604,2000,389872,0,GL
+L00398,BP-0021,Payment,2026-11-18,P032,SB/10/604,Paid Shree Balaji Tools Distributors against SB/10/604,1010,0,389872,GL
+L00399,BP-0063,Payment,2026-11-18,P037,SCM/11/31,Paid Swift Cargo Movers Pvt Ltd against SCM/11/31,2000,53128,0,GL
+L00400,BP-0063,Payment,2026-11-18,P037,SCM/11/31,Paid Swift Cargo Movers Pvt Ltd against SCM/11/31,1010,0,53128,GL
+L00401,BP-0083,Payment,2026-11-18,P034,SM/2026/14,Paid Srinivas Murthy (Consultant) against SM/2026/14,2000,75000,0,GL
+L00402,BP-0083,Payment,2026-11-18,P034,SM/2026/14,Paid Srinivas Murthy (Consultant) against SM/2026/14,1010,0,75000,GL
+L00403,BR-0036,Receipt,2026-11-18,P039,STS/26-27/0253,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0253,1010,289218,0,GL
+L00404,BR-0036,Receipt,2026-11-18,P039,STS/26-27/0253,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0253,1100,0,289218,GL
+L00405,BR-0044,Receipt,2026-11-18,P030,STS/26-27/0261,Received from Secunderabad Pump Works against STS/26-27/0261,1010,263730,0,GL
+L00406,BR-0044,Receipt,2026-11-18,P030,STS/26-27/0261,Received from Secunderabad Pump Works against STS/26-27/0261,1100,0,263730,GL
+L00407,PV-0053,Purchase,2026-11-18,P037,SCM/11/33,Freight outward,6400,48530,0,GL
+L00408,PV-0053,Purchase,2026-11-18,P037,SCM/11/33,Freight outward,1310,8735,0,GL
+L00409,PV-0053,Purchase,2026-11-18,P037,SCM/11/33,Freight outward,2200,0,971,GL
+L00410,PV-0053,Purchase,2026-11-18,P037,SCM/11/33,Freight outward,2000,0,56294,GL
+L00411,PV-0062,Purchase,2026-11-18,P038,TZ/1182,Laptops (3 nos) for sales team,6900,180000,0,GL
+L00412,PV-0062,Purchase,2026-11-18,P038,TZ/1182,Laptops (3 nos) for sales team,1310,32400,0,GL
+L00413,PV-0062,Purchase,2026-11-18,P038,TZ/1182,Laptops (3 nos) for sales team,2000,0,212400,GL
+L00414,BR-0042,Receipt,2026-11-19,P005,STS/26-27/0259,Received from Bidar Steel Structures against STS/26-27/0259,1010,302434,0,GL
+L00415,BR-0042,Receipt,2026-11-19,P005,STS/26-27/0259,Received from Bidar Steel Structures against STS/26-27/0259,1100,0,302434,GL
+L00416,BP-0088,Payment,2026-11-20,P011,GST-10,GST for October 2026 paid (GSTR-3B),2110,953138,0,GL
+L00417,BP-0088,Payment,2026-11-20,P011,GST-10,GST for October 2026 paid (GSTR-3B),1010,0,953138,GL
+L00418,BR-0024,Receipt,2026-11-20,P012,STS/26-27/0241,Received from Godavari Engineering Works against STS/26-27/0241,1010,480968,0,GL
+L00419,BR-0024,Receipt,2026-11-20,P012,STS/26-27/0241,Received from Godavari Engineering Works against STS/26-27/0241,1100,0,480968,GL
+L00420,BR-0026,Receipt,2026-11-20,P012,STS/26-27/0243,Received from Godavari Engineering Works against STS/26-27/0243,1010,436718,0,GL
+L00421,BR-0026,Receipt,2026-11-20,P012,STS/26-27/0243,Received from Godavari Engineering Works against STS/26-27/0243,1100,0,436718,GL
+L00422,PV-0021,Purchase,2026-11-20,P008,DR/11/164,Purchase from Deccan Rubber Products - Rubber goods,5000,309800,0,GL
+L00423,PV-0021,Purchase,2026-11-20,P008,DR/11/164,Purchase from Deccan Rubber Products - Rubber goods,1310,55764,0,GL
+L00424,PV-0021,Purchase,2026-11-20,P008,DR/11/164,Purchase from Deccan Rubber Products - Rubber goods,2000,0,365564,GL
+L00425,SV-0040,Sales,2026-11-20,P002,STS/26-27/0287,Sales to Apex Fabricators Pvt Ltd - Pumps,1100,405330,0,GL
+L00426,SV-0040,Sales,2026-11-20,P002,STS/26-27/0287,Sales to Apex Fabricators Pvt Ltd - Pumps,4000,0,343500,GL
+L00427,SV-0040,Sales,2026-11-20,P002,STS/26-27/0287,Sales to Apex Fabricators Pvt Ltd - Pumps,2100,0,61830,GL
+L00428,BP-0015,Payment,2026-11-21,P017,KA/10/363,Paid Kolhapur Agro Parts against KA/10/363,2000,224700,0,GL
+L00429,BP-0015,Payment,2026-11-21,P017,KA/10/363,Paid Kolhapur Agro Parts against KA/10/363,1010,0,224700,GL
+L00430,BR-0048,Receipt,2026-11-21,P013,STS/26-27/0265,Received from Hitech City Facilities LLP against STS/26-27/0265,1010,217946,0,GL
+L00431,BR-0048,Receipt,2026-11-21,P013,STS/26-27/0265,Received from Hitech City Facilities LLP against STS/26-27/0265,1100,0,217946,GL
+L00432,SV-0041,Sales,2026-11-21,P018,STS/26-27/0288,Sales to Kurnool Power Equipments - Pumps,1100,582802,0,GL
+L00433,SV-0041,Sales,2026-11-21,P018,STS/26-27/0288,Sales to Kurnool Power Equipments - Pumps,4000,0,493900,GL
+L00434,SV-0041,Sales,2026-11-21,P018,STS/26-27/0288,Sales to Kurnool Power Equipments - Pumps,2100,0,88902,GL
+L00435,SV-0042,Sales,2026-11-21,P021,STS/26-27/0289,Sales to Medak Auto Components Pvt Ltd - Valves,1100,447810,0,GL
+L00436,SV-0042,Sales,2026-11-21,P021,STS/26-27/0289,Sales to Medak Auto Components Pvt Ltd - Valves,4000,0,379500,GL
+L00437,SV-0042,Sales,2026-11-21,P021,STS/26-27/0289,Sales to Medak Auto Components Pvt Ltd - Valves,2100,0,68310,GL
+L00438,BR-0020,Receipt,2026-11-23,P021,STS/26-27/0237,Received from Medak Auto Components Pvt Ltd against STS/26-27/0237 (TDS u/s 194Q Rs 471),1010,555191,0,GL
+L00439,BR-0020,Receipt,2026-11-23,P021,STS/26-27/0237,Received from Medak Auto Components Pvt Ltd against STS/26-27/0237 (TDS u/s 194Q Rs 471),1320,471,0,GL
+L00440,BR-0020,Receipt,2026-11-23,P021,STS/26-27/0237,Received from Medak Auto Components Pvt Ltd against STS/26-27/0237 (TDS u/s 194Q Rs 471),1100,0,555662,GL
+L00441,PV-0054,Purchase,2026-11-23,P037,SCM/11/34,Freight outward,6400,58850,0,GL
+L00442,PV-0054,Purchase,2026-11-23,P037,SCM/11/34,Freight outward,1310,10593,0,GL
+L00443,PV-0054,Purchase,2026-11-23,P037,SCM/11/34,Freight outward,2200,0,1177,GL
+L00444,PV-0054,Purchase,2026-11-23,P037,SCM/11/34,Freight outward,2000,0,68266,GL
+L00445,BR-0030,Receipt,2026-11-24,P005,STS/26-27/0247,Received from Bidar Steel Structures against STS/26-27/0247,1010,339132,0,GL
+L00446,BR-0030,Receipt,2026-11-24,P005,STS/26-27/0247,Received from Bidar Steel Structures against STS/26-27/0247,1100,0,339132,GL
+L00447,BR-0046,Receipt,2026-11-24,P002,STS/26-27/0263,Received from Apex Fabricators Pvt Ltd against STS/26-27/0263,1010,228330,0,GL
+L00448,BR-0046,Receipt,2026-11-24,P002,STS/26-27/0263,Received from Apex Fabricators Pvt Ltd against STS/26-27/0263,1100,0,228330,GL
+L00449,BR-0049,Receipt,2026-11-24,P030,STS/26-27/0266,Received from Secunderabad Pump Works against STS/26-27/0266,1010,618320,0,GL
+L00450,BR-0049,Receipt,2026-11-24,P030,STS/26-27/0266,Received from Secunderabad Pump Works against STS/26-27/0266,1100,0,618320,GL
+L00451,CN-0001,Credit Note,2026-11-24,P012,STS/CN/26-27/007,Goods returned - damaged in transit,4010,40000,0,GL
+L00452,CN-0001,Credit Note,2026-11-24,P012,STS/CN/26-27/007,Goods returned - damaged in transit,2100,7200,0,GL
+L00453,CN-0001,Credit Note,2026-11-24,P012,STS/CN/26-27/007,Goods returned - damaged in transit,1100,0,47200,GL
+L00454,PV-0022,Purchase,2026-11-24,P024,NV/11/616,Purchase from Nashik Valve Works - Valves,5000,291000,0,GL
+L00455,PV-0022,Purchase,2026-11-24,P024,NV/11/616,Purchase from Nashik Valve Works - Valves,1310,52380,0,GL
+L00456,PV-0022,Purchase,2026-11-24,P024,NV/11/616,Purchase from Nashik Valve Works - Valves,2000,0,343380,GL
+L00457,BP-0022,Payment,2026-11-25,P008,DR/10/134,Paid Deccan Rubber Products against DR/10/134,2000,512120,0,GL
+L00458,BP-0022,Payment,2026-11-25,P008,DR/10/134,Paid Deccan Rubber Products against DR/10/134,1010,0,512120,GL
+L00459,BP-0064,Payment,2026-11-25,P037,SCM/11/32,Paid Swift Cargo Movers Pvt Ltd against SCM/11/32,2000,62628,0,GL
+L00460,BP-0064,Payment,2026-11-25,P037,SCM/11/32,Paid Swift Cargo Movers Pvt Ltd against SCM/11/32,1010,0,62628,GL
+L00461,BR-0029,Receipt,2026-11-26,P005,STS/26-27/0246,Received from Bidar Steel Structures against STS/26-27/0246,1010,462560,0,GL
+L00462,BR-0029,Receipt,2026-11-26,P005,STS/26-27/0246,Received from Bidar Steel Structures against STS/26-27/0246,1100,0,462560,GL
+L00463,CP-0004,Cash Payment,2026-11-27,P025,PCV-11-1,Local conveyance,6900,4410,0,GL
+L00464,CP-0004,Cash Payment,2026-11-27,P025,PCV-11-1,Local conveyance,1000,0,4410,GL
+L00465,SV-0043,Sales,2026-11-27,P012,STS/26-27/0290,Sales to Godavari Engineering Works - Rubber goods,1100,542918,0,GL
+L00466,SV-0043,Sales,2026-11-27,P012,STS/26-27/0290,Sales to Godavari Engineering Works - Rubber goods,4000,0,460100,GL
+L00467,SV-0043,Sales,2026-11-27,P012,STS/26-27/0290,Sales to Godavari Engineering Works - Rubber goods,2100,0,82818,GL
+L00468,BP-0024,Payment,2026-11-29,P008,DR/10/446,Paid Deccan Rubber Products against DR/10/446,2000,656080,0,GL
+L00469,BP-0024,Payment,2026-11-29,P008,DR/10/446,Paid Deccan Rubber Products against DR/10/446,1010,0,656080,GL
+L00470,BP-0067,Payment,2026-11-30,,BC-11,Bank charges,6600,708,0,GL
+L00471,BP-0067,Payment,2026-11-30,,BC-11,Bank charges,1010,0,708,GL
+L00472,BP-0068,Payment,2026-11-30,P003,EMI-11,Term loan EMI Nov-26,2500,100000,0,GL
+L00473,BP-0068,Payment,2026-11-30,P003,EMI-11,Term loan EMI Nov-26,6800,26583,0,GL
+L00474,BP-0068,Payment,2026-11-30,P003,EMI-11,Term loan EMI Nov-26,1010,0,126583,GL
+L00475,BR-0028,Receipt,2026-11-30,P021,STS/26-27/0245,Received from Medak Auto Components Pvt Ltd against STS/26-27/0245 (TDS u/s 194Q Rs 305),1010,359123,0,GL
+L00476,BR-0028,Receipt,2026-11-30,P021,STS/26-27/0245,Received from Medak Auto Components Pvt Ltd against STS/26-27/0245 (TDS u/s 194Q Rs 305),1320,305,0,GL
+L00477,BR-0028,Receipt,2026-11-30,P021,STS/26-27/0245,Received from Medak Auto Components Pvt Ltd against STS/26-27/0245 (TDS u/s 194Q Rs 305),1100,0,359428,GL
+L00478,JV-0002,Journal,2026-11-30,P009,SAL-NOV,Salaries for November 2026 - payroll JV,6000,520000,0,GL
+L00479,JV-0002,Journal,2026-11-30,P009,SAL-NOV,Salaries for November 2026 - payroll JV,2200,0,38000,GL
+L00480,JV-0002,Journal,2026-11-30,P009,SAL-NOV,Salaries for November 2026 - payroll JV,2300,0,482000,GL
+L00481,JV-0004,Journal,2026-11-30,,GST-11,GST set-off for Nov-26,2100,1132693,0,GL
+L00482,JV-0004,Journal,2026-11-30,,GST-11,GST set-off for Nov-26,1310,0,844779,GL
+L00483,JV-0004,Journal,2026-11-30,,GST-11,GST set-off for Nov-26,2110,0,287914,GL
+L00484,PV-0048,Purchase,2026-11-30,P029,RA/NOV/26,Accounting & tax retainer Nov-26,6300,30000,0,GL
+L00485,PV-0048,Purchase,2026-11-30,P029,RA/NOV/26,Accounting & tax retainer Nov-26,1310,5400,0,GL
+L00486,PV-0048,Purchase,2026-11-30,P029,RA/NOV/26,Accounting & tax retainer Nov-26,2200,0,3000,GL
+L00487,PV-0048,Purchase,2026-11-30,P029,RA/NOV/26,Accounting & tax retainer Nov-26,2000,0,32400,GL
+L00488,PV-0049,Purchase,2026-11-30,P016,KRK/NOV,Sales commission Nov-26,6950,40000,0,GL
+L00489,PV-0049,Purchase,2026-11-30,P016,KRK/NOV,Sales commission Nov-26,2200,0,800,GL
+L00490,PV-0049,Purchase,2026-11-30,P016,KRK/NOV,Sales commission Nov-26,2000,0,39200,GL
+L00491,PV-0050,Purchase,2026-11-30,P001,AC/NOV/26,Staff lunch Nov-26,6910,25000,0,GL
+L00492,PV-0050,Purchase,2026-11-30,P001,AC/NOV/26,Staff lunch Nov-26,1310,1250,0,GL
+L00493,PV-0050,Purchase,2026-11-30,P001,AC/NOV/26,Staff lunch Nov-26,2000,0,26250,GL
+L00494,SV-0044,Sales,2026-11-30,P040,STS/26-27/0291,Sales to Warangal Agro Machinery - Agricultural machinery parts,1100,344925,0,GL
+L00495,SV-0044,Sales,2026-11-30,P040,STS/26-27/0291,Sales to Warangal Agro Machinery - Agricultural machinery parts,4000,0,328500,GL
+L00496,SV-0044,Sales,2026-11-30,P040,STS/26-27/0291,Sales to Warangal Agro Machinery - Agricultural machinery parts,2100,0,16425,GL
+L00497,SV-0045,Sales,2026-11-30,P026,STS/26-27/0292,Sales to Pune Hydraulics Pvt Ltd - Valves,1100,442028,0,GL
+L00498,SV-0045,Sales,2026-11-30,P026,STS/26-27/0292,Sales to Pune Hydraulics Pvt Ltd - Valves,4000,0,374600,GL
+L00499,SV-0045,Sales,2026-11-30,P026,STS/26-27/0292,Sales to Pune Hydraulics Pvt Ltd - Valves,2100,0,67428,GL
+L00500,BP-0071,Payment,2026-12-01,P033,SLE/RENT/12,Warehouse rent Dec-26,6100,150000,0,GL
+L00501,BP-0071,Payment,2026-12-01,P033,SLE/RENT/12,Warehouse rent Dec-26,1310,27000,0,GL
+L00502,BP-0071,Payment,2026-12-01,P033,SLE/RENT/12,Warehouse rent Dec-26,2200,0,15000,GL
+L00503,BP-0071,Payment,2026-12-01,P033,SLE/RENT/12,Warehouse rent Dec-26,1010,0,162000,GL
+L00504,BP-0072,Payment,2026-12-01,P009,SAL-NOV,Salaries for November 2026 paid,2300,482000,0,GL
+L00505,BP-0072,Payment,2026-12-01,P009,SAL-NOV,Salaries for November 2026 paid,1010,0,482000,GL
+L00506,BR-0027,Receipt,2026-12-01,P026,STS/26-27/0244,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0244,1010,576784,0,GL
+L00507,BR-0027,Receipt,2026-12-01,P026,STS/26-27/0244,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0244,1100,0,576784,GL
+L00508,BR-0031,Receipt,2026-12-01,P021,STS/26-27/0248,Received from Medak Auto Components Pvt Ltd against STS/26-27/0248 (TDS u/s 194Q Rs 558),1010,657528,0,GL
+L00509,BR-0031,Receipt,2026-12-01,P021,STS/26-27/0248,Received from Medak Auto Components Pvt Ltd against STS/26-27/0248 (TDS u/s 194Q Rs 558),1320,558,0,GL
+L00510,BR-0031,Receipt,2026-12-01,P021,STS/26-27/0248,Received from Medak Auto Components Pvt Ltd against STS/26-27/0248 (TDS u/s 194Q Rs 558),1100,0,658086,GL
+L00511,PV-0023,Purchase,2026-12-01,P004,BB/12/169,Purchase from Bharat Bearings Agency - Bearings,5000,199800,0,GL
+L00512,PV-0023,Purchase,2026-12-01,P004,BB/12/169,Purchase from Bharat Bearings Agency - Bearings,1310,35964,0,GL
+L00513,PV-0023,Purchase,2026-12-01,P004,BB/12/169,Purchase from Bharat Bearings Agency - Bearings,2000,0,235764,GL
+L00514,PV-0024,Purchase,2026-12-01,P032,SB/12/310,Purchase from Shree Balaji Tools Distributors - Power tools,5000,479900,0,GL
+L00515,PV-0024,Purchase,2026-12-01,P032,SB/12/310,Purchase from Shree Balaji Tools Distributors - Power tools,1310,86382,0,GL
+L00516,PV-0024,Purchase,2026-12-01,P032,SB/12/310,Purchase from Shree Balaji Tools Distributors - Power tools,2000,0,566282,GL
+L00517,BP-0082,Payment,2026-12-02,P038,TZ/1182,Paid TechZone Systems against TZ/1182,2000,212400,0,GL
+L00518,BP-0082,Payment,2026-12-02,P038,TZ/1182,Paid TechZone Systems against TZ/1182,1010,0,212400,GL
+L00519,CV-0003,Contra,2026-12-02,,PC-12,Cash withdrawn for petty cash,1000,20000,0,GL
+L00520,CV-0003,Contra,2026-12-02,,PC-12,Cash withdrawn for petty cash,1010,0,20000,GL
+L00521,PV-0025,Purchase,2026-12-02,P004,BB/12/607,Purchase from Bharat Bearings Agency - Bearings,5000,248300,0,GL
+L00522,PV-0025,Purchase,2026-12-02,P004,BB/12/607,Purchase from Bharat Bearings Agency - Bearings,1310,44694,0,GL
+L00523,PV-0025,Purchase,2026-12-02,P004,BB/12/607,Purchase from Bharat Bearings Agency - Bearings,2000,0,292994,GL
+L00524,PV-0026,Purchase,2026-12-02,P032,SB/12/305,Purchase from Shree Balaji Tools Distributors - Power tools,5000,379300,0,GL
+L00525,PV-0026,Purchase,2026-12-02,P032,SB/12/305,Purchase from Shree Balaji Tools Distributors - Power tools,1310,68274,0,GL
+L00526,PV-0026,Purchase,2026-12-02,P032,SB/12/305,Purchase from Shree Balaji Tools Distributors - Power tools,2000,0,447574,GL
+L00527,SV-0046,Sales,2026-12-02,P040,STS/26-27/0293,Sales to Warangal Agro Machinery - Agricultural machinery parts,1100,391335,0,GL
+L00528,SV-0046,Sales,2026-12-02,P040,STS/26-27/0293,Sales to Warangal Agro Machinery - Agricultural machinery parts,4000,0,372700,GL
+L00529,SV-0046,Sales,2026-12-02,P040,STS/26-27/0293,Sales to Warangal Agro Machinery - Agricultural machinery parts,2100,0,18635,GL
+L00530,SV-0047,Sales,2026-12-02,P023,STS/26-27/0294,Sales to Nalgonda Precision Castings Pvt Ltd - Power tools,1100,373942,0,GL
+L00531,SV-0047,Sales,2026-12-02,P023,STS/26-27/0294,Sales to Nalgonda Precision Castings Pvt Ltd - Power tools,4000,0,316900,GL
+L00532,SV-0047,Sales,2026-12-02,P023,STS/26-27/0294,Sales to Nalgonda Precision Castings Pvt Ltd - Power tools,2100,0,57042,GL
+L00533,BP-0065,Payment,2026-12-03,P037,SCM/11/33,Paid Swift Cargo Movers Pvt Ltd against SCM/11/33,2000,56294,0,GL
+L00534,BP-0065,Payment,2026-12-03,P037,SCM/11/33,Paid Swift Cargo Movers Pvt Ltd against SCM/11/33,1010,0,56294,GL
+L00535,BR-0055,Receipt,2026-12-03,P023,STS/26-27/0272,Received from Nalgonda Precision Castings Pvt Ltd against STS/26-27/0272,1010,412292,0,GL
+L00536,BR-0055,Receipt,2026-12-03,P023,STS/26-27/0272,Received from Nalgonda Precision Castings Pvt Ltd against STS/26-27/0272,1100,0,412292,GL
+L00537,PV-0027,Purchase,2026-12-03,P028,RF/12/419,Purchase from Rajkot Fasteners Co - Fasteners,5000,324300,0,GL
+L00538,PV-0027,Purchase,2026-12-03,P028,RF/12/419,Purchase from Rajkot Fasteners Co - Fasteners,1310,58374,0,GL
+L00539,PV-0027,Purchase,2026-12-03,P028,RF/12/419,Purchase from Rajkot Fasteners Co - Fasteners,2000,0,382674,GL
+L00540,PV-0028,Purchase,2026-12-03,P032,SB/12/884,Purchase from Shree Balaji Tools Distributors - Fasteners,5000,494100,0,GL
+L00541,PV-0028,Purchase,2026-12-03,P032,SB/12/884,Purchase from Shree Balaji Tools Distributors - Fasteners,1310,88938,0,GL
+L00542,PV-0028,Purchase,2026-12-03,P032,SB/12/884,Purchase from Shree Balaji Tools Distributors - Fasteners,2000,0,583038,GL
+L00543,PV-0029,Purchase,2026-12-03,P008,DR/12/939,Purchase from Deccan Rubber Products - Rubber goods,5000,230900,0,GL
+L00544,PV-0029,Purchase,2026-12-03,P008,DR/12/939,Purchase from Deccan Rubber Products - Rubber goods,1310,41562,0,GL
+L00545,PV-0029,Purchase,2026-12-03,P008,DR/12/939,Purchase from Deccan Rubber Products - Rubber goods,2000,0,272462,GL
+L00546,PV-0059,Purchase,2026-12-03,P037,SCM/12/32,Freight outward,6400,56160,0,GL
+L00547,PV-0059,Purchase,2026-12-03,P037,SCM/12/32,Freight outward,1310,10109,0,GL
+L00548,PV-0059,Purchase,2026-12-03,P037,SCM/12/32,Freight outward,2200,0,1123,GL
+L00549,PV-0059,Purchase,2026-12-03,P037,SCM/12/32,Freight outward,2000,0,65146,GL
+L00550,SV-0048,Sales,2026-12-03,P023,STS/26-27/0295,Sales to Nalgonda Precision Castings Pvt Ltd - Rubber goods,1100,575368,0,GL
+L00551,SV-0048,Sales,2026-12-03,P023,STS/26-27/0295,Sales to Nalgonda Precision Castings Pvt Ltd - Rubber goods,4000,0,487600,GL
+L00552,SV-0048,Sales,2026-12-03,P023,STS/26-27/0295,Sales to Nalgonda Precision Castings Pvt Ltd - Rubber goods,2100,0,87768,GL
+L00553,SV-0049,Sales,2026-12-03,P023,STS/26-27/0296,Sales to Nalgonda Precision Castings Pvt Ltd - Power tools,1100,315768,0,GL
+L00554,SV-0049,Sales,2026-12-03,P023,STS/26-27/0296,Sales to Nalgonda Precision Castings Pvt Ltd - Power tools,4000,0,267600,GL
+L00555,SV-0049,Sales,2026-12-03,P023,STS/26-27/0296,Sales to Nalgonda Precision Castings Pvt Ltd - Power tools,2100,0,48168,GL
+L00556,SV-0050,Sales,2026-12-04,P023,STS/26-27/0297,Sales to Nalgonda Precision Castings Pvt Ltd - Valves,1100,578790,0,GL
+L00557,SV-0050,Sales,2026-12-04,P023,STS/26-27/0297,Sales to Nalgonda Precision Castings Pvt Ltd - Valves,4000,0,490500,GL
+L00558,SV-0050,Sales,2026-12-04,P023,STS/26-27/0297,Sales to Nalgonda Precision Castings Pvt Ltd - Valves,2100,0,88290,GL
+L00559,BP-0060,Payment,2026-12-05,P016,KRK/NOV,Paid K. Ravi Kumar (Sales Agent) against KRK/NOV,2000,39200,0,GL
+L00560,BP-0060,Payment,2026-12-05,P016,KRK/NOV,Paid K. Ravi Kumar (Sales Agent) against KRK/NOV,1010,0,39200,GL
+L00561,BR-0040,Receipt,2026-12-05,P026,STS/26-27/0257,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0257,1010,284026,0,GL
+L00562,BR-0040,Receipt,2026-12-05,P026,STS/26-27/0257,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0257,1100,0,284026,GL
+L00563,CP-0008,Cash Payment,2026-12-06,P025,PCV-12-2,Courier charges,6900,2980,0,GL
+L00564,CP-0008,Cash Payment,2026-12-06,P025,PCV-12-2,Courier charges,1000,0,2980,GL
+L00565,BP-0061,Payment,2026-12-07,P001,AC/NOV/26,Paid Annapurna Caterers against AC/NOV/26,2000,26250,0,GL
+L00566,BP-0061,Payment,2026-12-07,P001,AC/NOV/26,Paid Annapurna Caterers against AC/NOV/26,1010,0,26250,GL
+L00567,BR-0041,Receipt,2026-12-07,P039,STS/26-27/0258,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0258,1010,596018,0,GL
+L00568,BR-0041,Receipt,2026-12-07,P039,STS/26-27/0258,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0258,1100,0,596018,GL
+L00569,PV-0030,Purchase,2026-12-07,P032,SB/12/298,Purchase from Shree Balaji Tools Distributors - Fasteners,5000,400200,0,GL
+L00570,PV-0030,Purchase,2026-12-07,P032,SB/12/298,Purchase from Shree Balaji Tools Distributors - Fasteners,1310,72036,0,GL
+L00571,PV-0030,Purchase,2026-12-07,P032,SB/12/298,Purchase from Shree Balaji Tools Distributors - Fasteners,2000,0,472236,GL
+L00572,SV-0051,Sales,2026-12-07,P005,STS/26-27/0298,Sales to Bidar Steel Structures - Rubber goods,1100,655136,0,GL
+L00573,SV-0051,Sales,2026-12-07,P005,STS/26-27/0298,Sales to Bidar Steel Structures - Rubber goods,4000,0,555200,GL
+L00574,SV-0051,Sales,2026-12-07,P005,STS/26-27/0298,Sales to Bidar Steel Structures - Rubber goods,2100,0,99936,GL
+L00575,BP-0023,Payment,2026-12-08,P020,LH/10/812,Paid Ludhiana Hand Tools Pvt Ltd against LH/10/812,2000,291342,0,GL
+L00576,BP-0023,Payment,2026-12-08,P020,LH/10/812,Paid Ludhiana Hand Tools Pvt Ltd against LH/10/812,1010,0,291342,GL
+L00577,BP-0026,Payment,2026-12-08,P032,SB/11/530,Paid Shree Balaji Tools Distributors against SB/11/530,2000,256060,0,GL
+L00578,BP-0026,Payment,2026-12-08,P032,SB/11/530,Paid Shree Balaji Tools Distributors against SB/11/530,1010,0,256060,GL
+L00579,BP-0066,Payment,2026-12-08,P037,SCM/11/34,Paid Swift Cargo Movers Pvt Ltd against SCM/11/34,2000,68266,0,GL
+L00580,BP-0066,Payment,2026-12-08,P037,SCM/11/34,Paid Swift Cargo Movers Pvt Ltd against SCM/11/34,1010,0,68266,GL
+L00581,BP-0079,Payment,2026-12-08,P035,ELEC-11,Electricity bill Nov-26,6200,45300,0,GL
+L00582,BP-0079,Payment,2026-12-08,P035,ELEC-11,Electricity bill Nov-26,1010,0,45300,GL
+L00583,BR-0038,Receipt,2026-12-08,P026,STS/26-27/0255,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0255,1010,428458,0,GL
+L00584,BR-0038,Receipt,2026-12-08,P026,STS/26-27/0255,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0255,1100,0,428458,GL
+L00585,BR-0060,Receipt,2026-12-08,P030,STS/26-27/0281,Received from Secunderabad Pump Works against STS/26-27/0281,1010,249806,0,GL
+L00586,BR-0060,Receipt,2026-12-08,P030,STS/26-27/0281,Received from Secunderabad Pump Works against STS/26-27/0281,1100,0,249806,GL
+L00587,SV-0052,Sales,2026-12-08,P005,STS/26-27/0299,Sales to Bidar Steel Structures - Rubber goods,1100,464094,0,GL
+L00588,SV-0052,Sales,2026-12-08,P005,STS/26-27/0299,Sales to Bidar Steel Structures - Rubber goods,4000,0,393300,GL
+L00589,SV-0052,Sales,2026-12-08,P005,STS/26-27/0299,Sales to Bidar Steel Structures - Rubber goods,2100,0,70794,GL
+L00590,BR-0039,Receipt,2026-12-09,P026,STS/26-27/0256,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0256,1010,316476,0,GL
+L00591,BR-0039,Receipt,2026-12-09,P026,STS/26-27/0256,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0256,1100,0,316476,GL
+L00592,PV-0031,Purchase,2026-12-09,P020,LH/12/595,Purchase from Ludhiana Hand Tools Pvt Ltd - Power tools,5000,330700,0,GL
+L00593,PV-0031,Purchase,2026-12-09,P020,LH/12/595,Purchase from Ludhiana Hand Tools Pvt Ltd - Power tools,1310,59526,0,GL
+L00594,PV-0031,Purchase,2026-12-09,P020,LH/12/595,Purchase from Ludhiana Hand Tools Pvt Ltd - Power tools,2000,0,390226,GL
+L00595,PV-0065,Purchase,2026-12-09,P014,HER/611,Forklift battery servicing,6500,22000,0,GL
+L00596,PV-0065,Purchase,2026-12-09,P014,HER/611,Forklift battery servicing,1310,3960,0,GL
+L00597,PV-0065,Purchase,2026-12-09,P014,HER/611,Forklift battery servicing,2000,0,25960,GL
+L00598,BP-0073,Payment,2026-12-10,P010,FN/12/26,Broadband charges,6940,3500,0,GL
+L00599,BP-0073,Payment,2026-12-10,P010,FN/12/26,Broadband charges,1310,630,0,GL
+L00600,BP-0073,Payment,2026-12-10,P010,FN/12/26,Broadband charges,1010,0,4130,GL
+L00601,BR-0061,Receipt,2026-12-10,P013,STS/26-27/0282,Received from Hitech City Facilities LLP against STS/26-27/0282,1010,428694,0,GL
+L00602,BR-0061,Receipt,2026-12-10,P013,STS/26-27/0282,Received from Hitech City Facilities LLP against STS/26-27/0282,1100,0,428694,GL
+L00603,BP-0029,Payment,2026-12-11,P032,SB/11/505,Paid Shree Balaji Tools Distributors against SB/11/505,2000,682630,0,GL
+L00604,BP-0029,Payment,2026-12-11,P032,SB/11/505,Paid Shree Balaji Tools Distributors against SB/11/505,1010,0,682630,GL
+L00605,BP-0030,Payment,2026-12-12,P004,BB/11/302,Paid Bharat Bearings Agency against BB/11/302,2000,516604,0,GL
+L00606,BP-0030,Payment,2026-12-12,P004,BB/11/302,Paid Bharat Bearings Agency against BB/11/302,1010,0,516604,GL
+L00607,BP-0078,Payment,2026-12-12,P015,CHL-11,TDS for November 2026 deposited (Challan 281),2200,60944,0,GL
+L00608,BP-0078,Payment,2026-12-12,P015,CHL-11,TDS for November 2026 deposited (Challan 281),1010,0,60944,GL
+L00609,BR-0045,Receipt,2026-12-12,P005,STS/26-27/0262,Received from Bidar Steel Structures against STS/26-27/0262,1010,375594,0,GL
+L00610,BR-0045,Receipt,2026-12-12,P005,STS/26-27/0262,Received from Bidar Steel Structures against STS/26-27/0262,1100,0,375594,GL
+L00611,PV-0032,Purchase,2026-12-12,P024,NV/12/336,Purchase from Nashik Valve Works - Valves,5000,567300,0,GL
+L00612,PV-0032,Purchase,2026-12-12,P024,NV/12/336,Purchase from Nashik Valve Works - Valves,1310,102114,0,GL
+L00613,PV-0032,Purchase,2026-12-12,P024,NV/12/336,Purchase from Nashik Valve Works - Valves,2000,0,669414,GL
+L00614,PV-0060,Purchase,2026-12-12,P037,SCM/12/33,Freight outward,6400,57160,0,GL
+L00615,PV-0060,Purchase,2026-12-12,P037,SCM/12/33,Freight outward,1310,10289,0,GL
+L00616,PV-0060,Purchase,2026-12-12,P037,SCM/12/33,Freight outward,2200,0,1143,GL
+L00617,PV-0060,Purchase,2026-12-12,P037,SCM/12/33,Freight outward,2000,0,66306,GL
+L00618,SV-0053,Sales,2026-12-12,P030,STS/26-27/0300,Sales to Secunderabad Pump Works - Valves,1100,655962,0,GL
+L00619,SV-0053,Sales,2026-12-12,P030,STS/26-27/0300,Sales to Secunderabad Pump Works - Valves,4000,0,555900,GL
+L00620,SV-0053,Sales,2026-12-12,P030,STS/26-27/0300,Sales to Secunderabad Pump Works - Valves,2100,0,100062,GL
+L00621,CP-0007,Cash Payment,2026-12-13,P025,PCV-12-1,Pantry supplies,6900,4410,0,GL
+L00622,CP-0007,Cash Payment,2026-12-13,P025,PCV-12-1,Pantry supplies,1000,0,4410,GL
+L00623,BR-0043,Receipt,2026-12-14,P005,STS/26-27/0260,Received from Bidar Steel Structures against STS/26-27/0260,1010,237062,0,GL
+L00624,BR-0043,Receipt,2026-12-14,P005,STS/26-27/0260,Received from Bidar Steel Structures against STS/26-27/0260,1100,0,237062,GL
+L00625,BR-0051,Receipt,2026-12-14,P005,STS/26-27/0268,Received from Bidar Steel Structures against STS/26-27/0268,1010,605458,0,GL
+L00626,BR-0051,Receipt,2026-12-14,P005,STS/26-27/0268,Received from Bidar Steel Structures against STS/26-27/0268,1100,0,605458,GL
+L00627,BR-0052,Receipt,2026-12-14,P012,STS/26-27/0269,Received from Godavari Engineering Works against STS/26-27/0269,1010,492532,0,GL
+L00628,BR-0052,Receipt,2026-12-14,P012,STS/26-27/0269,Received from Godavari Engineering Works against STS/26-27/0269,1100,0,492532,GL
+L00629,BR-0053,Receipt,2026-12-15,P039,STS/26-27/0270,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0270,1010,392468,0,GL
+L00630,BR-0053,Receipt,2026-12-15,P039,STS/26-27/0270,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0270,1100,0,392468,GL
+L00631,BR-0065,Receipt,2026-12-15,P027,CAR-SALE,Sale of old company car,1010,250000,0,GL
+L00632,BR-0065,Receipt,2026-12-15,P027,CAR-SALE,Sale of old company car,4100,0,250000,GL
+L00633,SV-0054,Sales,2026-12-15,P006,STS/26-27/0301,Sales to Chennai Conveyor Systems Pvt Ltd - Pumps,1100,430582,0,GL
+L00634,SV-0054,Sales,2026-12-15,P006,STS/26-27/0301,Sales to Chennai Conveyor Systems Pvt Ltd - Pumps,4000,0,364900,GL
+L00635,SV-0054,Sales,2026-12-15,P006,STS/26-27/0301,Sales to Chennai Conveyor Systems Pvt Ltd - Pumps,2100,0,65682,GL
+L00636,SV-0055,Sales,2026-12-15,P021,STS/26-27/0302,Sales to Medak Auto Components Pvt Ltd - Valves,1100,518846,0,GL
+L00637,SV-0055,Sales,2026-12-15,P021,STS/26-27/0302,Sales to Medak Auto Components Pvt Ltd - Valves,4000,0,439700,GL
+L00638,SV-0055,Sales,2026-12-15,P021,STS/26-27/0302,Sales to Medak Auto Components Pvt Ltd - Valves,2100,0,79146,GL
+L00639,BP-0031,Payment,2026-12-16,P028,RF/11/517,Paid Rajkot Fasteners Co against RF/11/517,2000,416186,0,GL
+L00640,BP-0031,Payment,2026-12-16,P028,RF/11/517,Paid Rajkot Fasteners Co against RF/11/517,1010,0,416186,GL
+L00641,BP-0032,Payment,2026-12-16,P004,BB/11/916,Paid Bharat Bearings Agency against BB/11/916,2000,665756,0,GL
+L00642,BP-0032,Payment,2026-12-16,P004,BB/11/916,Paid Bharat Bearings Agency against BB/11/916,1010,0,665756,GL
+L00643,BP-0087,Payment,2026-12-16,P022,MS/7781,Office pantry & stationery - bulk order,6900,22000,0,GL
+L00644,BP-0087,Payment,2026-12-16,P022,MS/7781,Office pantry & stationery - bulk order,1010,0,22000,GL
+L00645,BR-0050,Receipt,2026-12-16,P021,STS/26-27/0267,Received from Medak Auto Components Pvt Ltd against STS/26-27/0267 (TDS u/s 194Q Rs 491),1010,578417,0,GL
+L00646,BR-0050,Receipt,2026-12-16,P021,STS/26-27/0267,Received from Medak Auto Components Pvt Ltd against STS/26-27/0267 (TDS u/s 194Q Rs 491),1320,491,0,GL
+L00647,BR-0050,Receipt,2026-12-16,P021,STS/26-27/0267,Received from Medak Auto Components Pvt Ltd against STS/26-27/0267 (TDS u/s 194Q Rs 491),1100,0,578908,GL
+L00648,SV-0056,Sales,2026-12-16,P040,STS/26-27/0303,Sales to Warangal Agro Machinery - Agricultural machinery parts,1100,534555,0,GL
+L00649,SV-0056,Sales,2026-12-16,P040,STS/26-27/0303,Sales to Warangal Agro Machinery - Agricultural machinery parts,4000,0,509100,GL
+L00650,SV-0056,Sales,2026-12-16,P040,STS/26-27/0303,Sales to Warangal Agro Machinery - Agricultural machinery parts,2100,0,25455,GL
+L00651,BP-0033,Payment,2026-12-17,P032,SB/11/399,Paid Shree Balaji Tools Distributors against SB/11/399,2000,418310,0,GL
+L00652,BP-0033,Payment,2026-12-17,P032,SB/11/399,Paid Shree Balaji Tools Distributors against SB/11/399,1010,0,418310,GL
+L00653,SV-0057,Sales,2026-12-17,P018,STS/26-27/0304,Sales to Kurnool Power Equipments - Bearings,1100,558966,0,GL
+L00654,SV-0057,Sales,2026-12-17,P018,STS/26-27/0304,Sales to Kurnool Power Equipments - Bearings,4000,0,473700,GL
+L00655,SV-0057,Sales,2026-12-17,P018,STS/26-27/0304,Sales to Kurnool Power Equipments - Bearings,2100,0,85266,GL
+L00656,BP-0074,Payment,2026-12-18,P037,SCM/12/32,Paid Swift Cargo Movers Pvt Ltd against SCM/12/32,2000,65146,0,GL
+L00657,BP-0074,Payment,2026-12-18,P037,SCM/12/32,Paid Swift Cargo Movers Pvt Ltd against SCM/12/32,1010,0,65146,GL
+L00658,DN-0001,Debit Note,2026-12-18,P032,STS/DN/26-27/003,Damaged power tools returned - debit note raised,2000,35400,0,GL
+L00659,DN-0001,Debit Note,2026-12-18,P032,STS/DN/26-27/003,Damaged power tools returned - debit note raised,5010,0,30000,GL
+L00660,DN-0001,Debit Note,2026-12-18,P032,STS/DN/26-27/003,Damaged power tools returned - debit note raised,1310,0,5400,GL
+L00661,PV-0033,Purchase,2026-12-18,P032,SB/12/576,Purchase from Shree Balaji Tools Distributors - Fasteners,5000,552100,0,GL
+L00662,PV-0033,Purchase,2026-12-18,P032,SB/12/576,Purchase from Shree Balaji Tools Distributors - Fasteners,1310,99378,0,GL
+L00663,PV-0033,Purchase,2026-12-18,P032,SB/12/576,Purchase from Shree Balaji Tools Distributors - Fasteners,2000,0,651478,GL
+L00664,BR-0056,Receipt,2026-12-19,P039,STS/26-27/0273,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0273,1010,421378,0,GL
+L00665,BR-0056,Receipt,2026-12-19,P039,STS/26-27/0273,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0273,1100,0,421378,GL
+L00666,PV-0061,Purchase,2026-12-19,P037,SCM/12/34,Freight outward,6400,47780,0,GL
+L00667,PV-0061,Purchase,2026-12-19,P037,SCM/12/34,Freight outward,1310,8600,0,GL
+L00668,PV-0061,Purchase,2026-12-19,P037,SCM/12/34,Freight outward,2200,0,956,GL
+L00669,PV-0061,Purchase,2026-12-19,P037,SCM/12/34,Freight outward,2000,0,55424,GL
+L00670,BP-0034,Payment,2026-12-20,P008,DR/11/164,Paid Deccan Rubber Products against DR/11/164,2000,365564,0,GL
+L00671,BP-0034,Payment,2026-12-20,P008,DR/11/164,Paid Deccan Rubber Products against DR/11/164,1010,0,365564,GL
+L00672,BP-0089,Payment,2026-12-20,P011,GST-11,GST for November 2026 paid (GSTR-3B),2110,287914,0,GL
+L00673,BP-0089,Payment,2026-12-20,P011,GST-11,GST for November 2026 paid (GSTR-3B),1010,0,287914,GL
+L00674,CP-0009,Cash Payment,2026-12-20,P025,PCV-12-3,Local conveyance,6900,2980,0,GL
+L00675,CP-0009,Cash Payment,2026-12-20,P025,PCV-12-3,Local conveyance,1000,0,2980,GL
+L00676,PV-0058,Purchase,2026-12-21,P037,SCM/12/31,Freight outward,6400,61910,0,GL
+L00677,PV-0058,Purchase,2026-12-21,P037,SCM/12/31,Freight outward,1310,11144,0,GL
+L00678,PV-0058,Purchase,2026-12-21,P037,SCM/12/31,Freight outward,2200,0,1238,GL
+L00679,PV-0058,Purchase,2026-12-21,P037,SCM/12/31,Freight outward,2000,0,71816,GL
+L00680,BP-0086,Payment,2026-12-22,P036,SWH/2212,Travel - Goa trip package (Sunway Holidays),6960,65000,0,GL
+L00681,BP-0086,Payment,2026-12-22,P036,SWH/2212,Travel - Goa trip package (Sunway Holidays),1010,0,65000,GL
+L00682,PV-0034,Purchase,2026-12-22,P008,DR/12/326,Purchase from Deccan Rubber Products - Rubber goods,5000,545400,0,GL
+L00683,PV-0034,Purchase,2026-12-22,P008,DR/12/326,Purchase from Deccan Rubber Products - Rubber goods,1310,98172,0,GL
+L00684,PV-0034,Purchase,2026-12-22,P008,DR/12/326,Purchase from Deccan Rubber Products - Rubber goods,2000,0,643572,GL
+L00685,PV-0035,Purchase,2026-12-22,P017,KA/12/371,Purchase from Kolhapur Agro Parts - Agricultural machinery parts,5000,351000,0,GL
+L00686,PV-0035,Purchase,2026-12-22,P017,KA/12/371,Purchase from Kolhapur Agro Parts - Agricultural machinery parts,1310,17550,0,GL
+L00687,PV-0035,Purchase,2026-12-22,P017,KA/12/371,Purchase from Kolhapur Agro Parts - Agricultural machinery parts,2000,0,368550,GL
+L00688,BP-0025,Payment,2026-12-23,P017,KA/11/835,Paid Kolhapur Agro Parts against KA/11/835,2000,388605,0,GL
+L00689,BP-0025,Payment,2026-12-23,P017,KA/11/835,Paid Kolhapur Agro Parts against KA/11/835,1010,0,388605,GL
+L00690,BP-0085,Payment,2026-12-23,P014,HER/611,Paid Hyderabad Electricals & Repairs against HER/611,2000,25960,0,GL
+L00691,BP-0085,Payment,2026-12-23,P014,HER/611,Paid Hyderabad Electricals & Repairs against HER/611,1010,0,25960,GL
+L00692,BR-0058,Receipt,2026-12-23,P012,STS/26-27/0275,Received from Godavari Engineering Works against STS/26-27/0275,1010,331698,0,GL
+L00693,BR-0058,Receipt,2026-12-23,P012,STS/26-27/0275,Received from Godavari Engineering Works against STS/26-27/0275,1100,0,331698,GL
+L00694,PV-0036,Purchase,2026-12-23,P028,RF/12/878,Purchase from Rajkot Fasteners Co - Fasteners,5000,300300,0,GL
+L00695,PV-0036,Purchase,2026-12-23,P028,RF/12/878,Purchase from Rajkot Fasteners Co - Fasteners,1310,54054,0,GL
+L00696,PV-0036,Purchase,2026-12-23,P028,RF/12/878,Purchase from Rajkot Fasteners Co - Fasteners,2000,0,354354,GL
+L00697,PV-0037,Purchase,2026-12-23,P032,SB/12/402,Purchase from Shree Balaji Tools Distributors - Power tools,5000,249900,0,GL
+L00698,PV-0037,Purchase,2026-12-23,P032,SB/12/402,Purchase from Shree Balaji Tools Distributors - Power tools,1310,44982,0,GL
+L00699,PV-0037,Purchase,2026-12-23,P032,SB/12/402,Purchase from Shree Balaji Tools Distributors - Power tools,2000,0,294882,GL
+L00700,SV-0058,Sales,2026-12-23,P012,STS/26-27/0305,Sales to Godavari Engineering Works - Power tools,1100,306092,0,GL
+L00701,SV-0058,Sales,2026-12-23,P012,STS/26-27/0305,Sales to Godavari Engineering Works - Power tools,4000,0,259400,GL
+L00702,SV-0058,Sales,2026-12-23,P012,STS/26-27/0305,Sales to Godavari Engineering Works - Power tools,2100,0,46692,GL
+L00703,SV-0059,Sales,2026-12-23,P026,STS/26-27/0306,Sales to Pune Hydraulics Pvt Ltd - Valves,1100,585280,0,GL
+L00704,SV-0059,Sales,2026-12-23,P026,STS/26-27/0306,Sales to Pune Hydraulics Pvt Ltd - Valves,4000,0,496000,GL
+L00705,SV-0059,Sales,2026-12-23,P026,STS/26-27/0306,Sales to Pune Hydraulics Pvt Ltd - Valves,2100,0,89280,GL
+L00706,BP-0035,Payment,2026-12-24,P024,NV/11/616,Paid Nashik Valve Works against NV/11/616,2000,343380,0,GL
+L00707,BP-0035,Payment,2026-12-24,P024,NV/11/616,Paid Nashik Valve Works against NV/11/616,1010,0,343380,GL
+L00708,BR-0059,Receipt,2026-12-24,P040,STS/26-27/0278,Received from Warangal Agro Machinery against STS/26-27/0278,1010,276885,0,GL
+L00709,BR-0059,Receipt,2026-12-24,P040,STS/26-27/0278,Received from Warangal Agro Machinery against STS/26-27/0278,1100,0,276885,GL
+L00710,PV-0038,Purchase,2026-12-24,P032,SB/12/211,Purchase from Shree Balaji Tools Distributors - Power tools,5000,327300,0,GL
+L00711,PV-0038,Purchase,2026-12-24,P032,SB/12/211,Purchase from Shree Balaji Tools Distributors - Power tools,1310,58914,0,GL
+L00712,PV-0038,Purchase,2026-12-24,P032,SB/12/211,Purchase from Shree Balaji Tools Distributors - Power tools,2000,0,386214,GL
+L00713,BP-0027,Payment,2026-12-25,P020,LH/11/471,Paid Ludhiana Hand Tools Pvt Ltd against LH/11/471,2000,666700,0,GL
+L00714,BP-0027,Payment,2026-12-25,P020,LH/11/471,Paid Ludhiana Hand Tools Pvt Ltd against LH/11/471,1010,0,666700,GL
+L00715,SV-0060,Sales,2026-12-25,P040,STS/26-27/0307,Sales to Warangal Agro Machinery - Agricultural machinery parts,1100,462210,0,GL
+L00716,SV-0060,Sales,2026-12-25,P040,STS/26-27/0307,Sales to Warangal Agro Machinery - Agricultural machinery parts,4000,0,440200,GL
+L00717,SV-0060,Sales,2026-12-25,P040,STS/26-27/0307,Sales to Warangal Agro Machinery - Agricultural machinery parts,2100,0,22010,GL
+L00718,BP-0028,Payment,2026-12-26,P007,CP/11/798,Paid Coimbatore Pump Industries Pvt Ltd against CP/11/798,2000,333114,0,GL
+L00719,BP-0028,Payment,2026-12-26,P007,CP/11/798,Paid Coimbatore Pump Industries Pvt Ltd against CP/11/798,1010,0,333114,GL
+L00720,PV-0039,Purchase,2026-12-26,P032,SB/12/738,Purchase from Shree Balaji Tools Distributors - Fasteners,5000,389800,0,GL
+L00721,PV-0039,Purchase,2026-12-26,P032,SB/12/738,Purchase from Shree Balaji Tools Distributors - Fasteners,1310,70164,0,GL
+L00722,PV-0039,Purchase,2026-12-26,P032,SB/12/738,Purchase from Shree Balaji Tools Distributors - Fasteners,2000,0,459964,GL
+L00723,BP-0075,Payment,2026-12-27,P037,SCM/12/33,Paid Swift Cargo Movers Pvt Ltd against SCM/12/33,2000,66306,0,GL
+L00724,BP-0075,Payment,2026-12-27,P037,SCM/12/33,Paid Swift Cargo Movers Pvt Ltd against SCM/12/33,1010,0,66306,GL
+L00725,BR-0064,Receipt,2026-12-28,P023,STS/26-27/0294,Received from Nalgonda Precision Castings Pvt Ltd against STS/26-27/0294,1010,373942,0,GL
+L00726,BR-0064,Receipt,2026-12-28,P023,STS/26-27/0294,Received from Nalgonda Precision Castings Pvt Ltd against STS/26-27/0294,1100,0,373942,GL
+L00727,PV-0040,Purchase,2026-12-29,P032,SB/12/607,Purchase from Shree Balaji Tools Distributors - Fasteners,5000,269400,0,GL
+L00728,PV-0040,Purchase,2026-12-29,P032,SB/12/607,Purchase from Shree Balaji Tools Distributors - Fasteners,1310,48492,0,GL
+L00729,PV-0040,Purchase,2026-12-29,P032,SB/12/607,Purchase from Shree Balaji Tools Distributors - Fasteners,2000,0,317892,GL
+L00730,BP-0059,Payment,2026-12-30,P029,RA/NOV/26,"Paid Rao & Associates, Chartered Accountants against RA/NOV/26",2000,32400,0,GL
+L00731,BP-0059,Payment,2026-12-30,P029,RA/NOV/26,"Paid Rao & Associates, Chartered Accountants against RA/NOV/26",1010,0,32400,GL
+L00732,BR-0054,Receipt,2026-12-30,P021,STS/26-27/0271,Received from Medak Auto Components Pvt Ltd against STS/26-27/0271 (TDS u/s 194Q Rs 476),1010,560850,0,GL
+L00733,BR-0054,Receipt,2026-12-30,P021,STS/26-27/0271,Received from Medak Auto Components Pvt Ltd against STS/26-27/0271 (TDS u/s 194Q Rs 476),1320,476,0,GL
+L00734,BR-0054,Receipt,2026-12-30,P021,STS/26-27/0271,Received from Medak Auto Components Pvt Ltd against STS/26-27/0271 (TDS u/s 194Q Rs 476),1100,0,561326,GL
+L00735,PV-0066,Purchase,2026-12-30,P037,SCM/1/02,Freight outward,6400,58400,0,GL
+L00736,PV-0066,Purchase,2026-12-30,P037,SCM/1/02,Freight outward,1310,10512,0,GL
+L00737,PV-0066,Purchase,2026-12-30,P037,SCM/1/02,Freight outward,2200,0,1168,GL
+L00738,PV-0066,Purchase,2026-12-30,P037,SCM/1/02,Freight outward,2000,0,67744,GL
+L00739,SV-0061,Sales,2026-12-30,P023,STS/26-27/0308,Sales to Nalgonda Precision Castings Pvt Ltd - Power tools,1100,555072,0,GL
+L00740,SV-0061,Sales,2026-12-30,P023,STS/26-27/0308,Sales to Nalgonda Precision Castings Pvt Ltd - Power tools,4000,0,470400,GL
+L00741,SV-0061,Sales,2026-12-30,P023,STS/26-27/0308,Sales to Nalgonda Precision Castings Pvt Ltd - Power tools,2100,0,84672,GL
+L00742,BP-0036,Payment,2026-12-31,P004,BB/12/169,Paid Bharat Bearings Agency against BB/12/169,2000,235764,0,GL
+L00743,BP-0036,Payment,2026-12-31,P004,BB/12/169,Paid Bharat Bearings Agency against BB/12/169,1010,0,235764,GL
+L00744,BP-0037,Payment,2026-12-31,P032,SB/12/310,Paid Shree Balaji Tools Distributors against SB/12/310,2000,566282,0,GL
+L00745,BP-0037,Payment,2026-12-31,P032,SB/12/310,Paid Shree Balaji Tools Distributors against SB/12/310,1010,0,566282,GL
+L00746,BR-0057,Receipt,2026-12-31,P021,STS/26-27/0274,Received from Medak Auto Components Pvt Ltd against STS/26-27/0274 (TDS u/s 194Q Rs 242),1010,284964,0,GL
+L00747,BR-0057,Receipt,2026-12-31,P021,STS/26-27/0274,Received from Medak Auto Components Pvt Ltd against STS/26-27/0274 (TDS u/s 194Q Rs 242),1320,242,0,GL
+L00748,BR-0057,Receipt,2026-12-31,P021,STS/26-27/0274,Received from Medak Auto Components Pvt Ltd against STS/26-27/0274 (TDS u/s 194Q Rs 242),1100,0,285206,GL
+L00749,BR-0062,Receipt,2026-12-31,P005,STS/26-27/0286,Received from Bidar Steel Structures against STS/26-27/0286,1010,529702,0,GL
+L00750,BR-0062,Receipt,2026-12-31,P005,STS/26-27/0286,Received from Bidar Steel Structures against STS/26-27/0286,1100,0,529702,GL
+L00751,BR-0063,Receipt,2026-12-31,P002,STS/26-27/0287,Received from Apex Fabricators Pvt Ltd against STS/26-27/0287,1010,405330,0,GL
+L00752,BR-0063,Receipt,2026-12-31,P002,STS/26-27/0287,Received from Apex Fabricators Pvt Ltd against STS/26-27/0287,1100,0,405330,GL
+L00753,JV-0005,Journal,2026-12-31,,GST-12,GST set-off for Dec-26,2100,1132222,0,GL
+L00754,JV-0005,Journal,2026-12-31,,GST-12,GST set-off for Dec-26,1310,0,1132222,GL
+L00755,JV-0005,Journal,2026-12-31,,GST-12,GST set-off for Dec-26,2110,0,0,GL
+L00756,PV-0055,Purchase,2026-12-31,P029,RA/DEC/26,Accounting & tax retainer Dec-26,6300,30000,0,GL
+L00757,PV-0055,Purchase,2026-12-31,P029,RA/DEC/26,Accounting & tax retainer Dec-26,1310,5400,0,GL
+L00758,PV-0055,Purchase,2026-12-31,P029,RA/DEC/26,Accounting & tax retainer Dec-26,2200,0,3000,GL
+L00759,PV-0055,Purchase,2026-12-31,P029,RA/DEC/26,Accounting & tax retainer Dec-26,2000,0,32400,GL
+L00760,PV-0056,Purchase,2026-12-31,P016,KRK/DEC,Sales commission Dec-26,6950,40000,0,GL
+L00761,PV-0056,Purchase,2026-12-31,P016,KRK/DEC,Sales commission Dec-26,2200,0,800,GL
+L00762,PV-0056,Purchase,2026-12-31,P016,KRK/DEC,Sales commission Dec-26,2000,0,39200,GL
+L00763,PV-0057,Purchase,2026-12-31,P001,AC/DEC/26,Staff lunch Dec-26,6910,25000,0,GL
+L00764,PV-0057,Purchase,2026-12-31,P001,AC/DEC/26,Staff lunch Dec-26,1310,1250,0,GL
+L00765,PV-0057,Purchase,2026-12-31,P001,AC/DEC/26,Staff lunch Dec-26,2000,0,26250,GL
+L00766,SV-0062,Sales,2026-12-31,P006,STS/26-27/0309,Sales to Chennai Conveyor Systems Pvt Ltd - Power tools,1100,415124,0,GL
+L00767,SV-0062,Sales,2026-12-31,P006,STS/26-27/0309,Sales to Chennai Conveyor Systems Pvt Ltd - Power tools,4000,0,351800,GL
+L00768,SV-0062,Sales,2026-12-31,P006,STS/26-27/0309,Sales to Chennai Conveyor Systems Pvt Ltd - Power tools,2100,0,63324,GL
+L00769,JE01,Adjustment,2026-12-31,,JE01,Accrue Dec-26 salaries,6000,520000,0,ADJ
+L00770,JE01,Adjustment,2026-12-31,,JE01,Accrue Dec-26 salaries,2200,0,38000,ADJ
+L00771,JE01,Adjustment,2026-12-31,,JE01,Accrue Dec-26 salaries,2300,0,482000,ADJ
+L00772,JE02,Adjustment,2026-12-31,,JE02,Accrue Dec-26 electricity,6200,48600,0,ADJ
+L00773,JE02,Adjustment,2026-12-31,,JE02,Accrue Dec-26 electricity,2400,0,48600,ADJ
+L00774,JE03,Adjustment,2026-12-31,,JE03,Accrue Q3 audit fee,6310,30000,0,ADJ
+L00775,JE03,Adjustment,2026-12-31,,JE03,Accrue Q3 audit fee,2400,0,30000,ADJ
+L00776,JE04,Adjustment,2026-12-31,,JE04,Unexpired insurance to prepaid,1300,89753,0,ADJ
+L00777,JE04,Adjustment,2026-12-31,,JE04,Unexpired insurance to prepaid,6920,0,89753,ADJ
+L00778,JE05,Adjustment,2026-12-31,,JE05,Unexpired software subscription to prepaid,1300,52274,0,ADJ
+L00779,JE05,Adjustment,2026-12-31,,JE05,Unexpired software subscription to prepaid,6930,0,52274,ADJ
+L00780,JE06,Adjustment,2026-12-31,,JE06,Capitalise laptops posted to Office Expenses,1510,180000,0,ADJ
+L00781,JE06,Adjustment,2026-12-31,,JE06,Capitalise laptops posted to Office Expenses,6900,0,180000,ADJ
+L00782,JE07,Adjustment,2026-12-31,,JE07,Q3 depreciation,6700,116447,0,ADJ
+L00783,JE07,Adjustment,2026-12-31,,JE07,Q3 depreciation,1590,0,116447,ADJ
+L00784,JE08,Adjustment,2026-12-31,,JE08,Disposal of company car V002; reverse proceeds posted to Other Income,1590,637671,0,ADJ
+L00785,JE08,Adjustment,2026-12-31,,JE08,Disposal of company car V002; reverse proceeds posted to Other Income,4100,250000,0,ADJ
+L00786,JE08,Adjustment,2026-12-31,,JE08,Disposal of company car V002; reverse proceeds posted to Other Income,1520,0,800000,ADJ
+L00787,JE08,Adjustment,2026-12-31,,JE08,Disposal of company car V002; reverse proceeds posted to Other Income,4100,0,87671,ADJ
+L00788,JE09,Adjustment,2026-12-31,,JE09,Dec-26 bank charges,6600,1180,0,ADJ
+L00789,JE09,Adjustment,2026-12-31,,JE09,Dec-26 bank charges,1010,0,1180,ADJ
+L00790,JE10,Adjustment,2026-12-31,,JE10,Dec-26 term loan EMI,2500,100000,0,ADJ
+L00791,JE10,Adjustment,2026-12-31,,JE10,Dec-26 term loan EMI,6800,25667,0,ADJ
+L00792,JE10,Adjustment,2026-12-31,,JE10,Dec-26 term loan EMI,1010,0,125667,ADJ
+L00793,JE11,Adjustment,2026-12-31,,JE11,Receipt from Warangal Agro Machinery not recorded,1010,354165,0,ADJ
+L00794,JE11,Adjustment,2026-12-31,P040,STS/26-27/0254,Receipt from Warangal Agro Machinery not recorded,1100,0,354165,ADJ
+L00795,JE12,Adjustment,2026-12-31,,JE12,Reverse duplicate payment BP-0038,1010,574424,0,ADJ
+L00796,JE12,Adjustment,2026-12-31,P032,SB/09/844,Reverse duplicate payment BP-0038,2000,0,574424,ADJ
+L00797,JE13,Adjustment,2026-12-31,,JE13,Transfer opening inventory,5100,6000000,0,ADJ
+L00798,JE13,Adjustment,2026-12-31,,JE13,Transfer opening inventory,1200,0,6000000,ADJ
+L00799,JE14,Adjustment,2026-12-31,,JE14,Closing inventory at lower of cost and NRV,1200,4700000,0,ADJ
+L00800,JE14,Adjustment,2026-12-31,,JE14,Closing inventory at lower of cost and NRV,5100,0,4700000,ADJ
+L00801,JE15,Adjustment,2026-12-31,,JE15,Provision for income tax on Q3 profit,7100,1130499,0,ADJ
+L00802,JE15,Adjustment,2026-12-31,,JE15,Provision for income tax on Q3 profit,2600,0,1130499,ADJ

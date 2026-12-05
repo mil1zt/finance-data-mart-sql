@@ -1,0 +1,41 @@
+party_id,party_name,party_type,state_code,credit_terms_days
+P001,Annapurna Caterers,Other,36,15
+P002,Apex Fabricators Pvt Ltd,Customer,36,30
+P003,Bank,Other,36,15
+P004,Bharat Bearings Agency,Supplier,36,30
+P005,Bidar Steel Structures,Customer,29,30
+P006,Chennai Conveyor Systems Pvt Ltd,Customer,33,60
+P007,Coimbatore Pump Industries Pvt Ltd,Supplier,33,45
+P008,Deccan Rubber Products,Supplier,36,30
+P009,Employees,Other,36,15
+P010,FiberNet Broadband Pvt Ltd,Other,36,15
+P011,GST Dept,Other,36,15
+P012,Godavari Engineering Works,Customer,36,45
+P013,Hitech City Facilities LLP,Customer,36,30
+P014,Hyderabad Electricals & Repairs,Other,36,15
+P015,Income Tax Dept,Other,36,15
+P016,K. Ravi Kumar (Sales Agent),Other,36,15
+P017,Kolhapur Agro Parts,Supplier,27,45
+P018,Kurnool Power Equipments,Customer,37,45
+P019,Ledgerly Cloud Software Pvt Ltd,Other,36,15
+P020,Ludhiana Hand Tools Pvt Ltd,Supplier,03,45
+P021,Medak Auto Components Pvt Ltd,Customer,36,60
+P022,Metro Stationers,Other,36,15
+P023,Nalgonda Precision Castings Pvt Ltd,Customer,36,30
+P024,Nashik Valve Works,Supplier,27,30
+P025,Petty cash,Other,36,15
+P026,Pune Hydraulics Pvt Ltd,Customer,27,60
+P027,R. Prasad,Other,36,15
+P028,Rajkot Fasteners Co,Supplier,24,30
+P029,"Rao & Associates, Chartered Accountants",Other,36,15
+P030,Secunderabad Pump Works,Customer,36,30
+P031,Shield General Insurance Co Ltd,Other,36,15
+P032,Shree Balaji Tools Distributors,Supplier,36,30
+P033,Sri Lakshmi Estates,Other,36,15
+P034,Srinivas Murthy (Consultant),Other,36,15
+P035,State Electricity Distribution Co,Other,36,15
+P036,Sunway Holidays,Other,36,15
+P037,Swift Cargo Movers Pvt Ltd,Other,36,15
+P038,TechZone Systems,Other,36,15
+P039,Vizag Marine Services Pvt Ltd,Customer,37,45
+P040,Warangal Agro Machinery,Customer,36,45

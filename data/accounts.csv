@@ -1,0 +1,48 @@
+account_code,account_name,account_type,schedule_iii_line
+1000,Cash in Hand,Asset,Cash and cash equivalents
+1010,Bank - Current Account,Asset,Cash and cash equivalents
+1100,Trade Receivables,Asset,Trade receivables
+1200,Inventory,Asset,Inventories
+1300,Prepaid Expenses,Asset,Other current assets
+1310,Input GST,Asset,Other current assets
+1320,TDS Receivable,Asset,Other current assets
+1400,Security Deposit - Warehouse,Asset,Other non-current financial assets
+1500,Furniture & Fixtures,Asset,"Property, plant and equipment"
+1510,Computers,Asset,"Property, plant and equipment"
+1520,Vehicles,Asset,"Property, plant and equipment"
+1590,Accumulated Depreciation,Asset,"Property, plant and equipment"
+2000,Trade Payables,Liability,Trade payables
+2100,Output GST,Liability,Other current liabilities
+2110,GST Payable (Net),Liability,Other current liabilities
+2200,TDS Payable,Liability,Other current liabilities
+2300,Salaries Payable,Liability,Other current liabilities
+2400,Accrued Expenses,Liability,Other current liabilities
+2500,Term Loan,Liability,Borrowings
+2600,Provision for Income Tax,Liability,Current tax liabilities (net)
+3000,Share Capital,Equity,Equity share capital
+3100,Retained Earnings,Equity,Other equity
+4000,Sales,Income,Revenue from operations
+4010,Sales Returns,Income,Revenue from operations
+4100,Other Income,Income,Other income
+5000,Purchases,Expense,Purchases of stock-in-trade
+5010,Purchase Returns,Expense,Purchases of stock-in-trade
+5100,Changes in Inventories,Expense,Changes in inventories of stock-in-trade
+6000,Salaries & Wages,Expense,Employee benefits expense
+6100,Rent,Expense,Other expenses
+6200,Electricity,Expense,Other expenses
+6300,Professional Fees,Expense,Other expenses
+6310,Audit Fees,Expense,Other expenses
+6400,Freight Outward,Expense,Other expenses
+6500,Repairs & Maintenance,Expense,Other expenses
+6600,Bank Charges,Expense,Finance costs
+6700,Depreciation,Expense,Depreciation and amortisation expense
+6800,Interest on Term Loan,Expense,Finance costs
+6900,Office Expenses,Expense,Other expenses
+6910,Staff Welfare,Expense,Employee benefits expense
+6920,Insurance,Expense,Other expenses
+6930,Software Subscriptions,Expense,Other expenses
+6940,Internet & Telephone,Expense,Other expenses
+6950,Sales Commission,Expense,Other expenses
+6960,Travel,Expense,Other expenses
+6970,Interest on Late Statutory Payments,Expense,Finance costs
+7100,Income Tax Expense,Tax,Tax expense
