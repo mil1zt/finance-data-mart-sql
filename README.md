@@ -71,9 +71,3 @@ tests/test_queries.py         pytest suite
 
 *The company, parties and figures are fictional (simulated data).*
 
-## Related projects
-
-- [Automated Bank Reconciliation Engine (Python)](https://github.com/mil1zt/bank-reconciliation-engine)
-- [Payments Settlement Reconciliation (Python + SQL)](https://github.com/mil1zt/payments-settlement-reconciliation)
-- [MIS Dashboard in Power BI](https://github.com/mil1zt/power-bi-mis-dashboard)
-- [Accounting portfolio: close, GST/TDS and audit working papers in Excel](https://github.com/mil1zt/accounting-portfolio)
