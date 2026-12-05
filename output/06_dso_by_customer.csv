@@ -1,0 +1,13 @@
+customer,credit_terms_days,invoiced,receivable,dso_days,avg_days_open,slowest_rank
+Chennai Conveyor Systems Pvt Ltd,60,1487980,1487980,92.0,25.0,1
+Kurnool Power Equipments,45,1141768,1141768,92.0,27.0,1
+Warangal Agro Machinery,45,2939160,2308110,72.0,28.0,3
+Godavari Engineering Works,45,2467852,1596422,60.0,38.0,4
+Pune Hydraulics Pvt Ltd,60,2603552,1574592,56.0,27.0,5
+Nalgonda Precision Castings Pvt Ltd,30,3844912,2024998,48.0,20.0,6
+Medak Auto Components Pvt Ltd,60,4204222,2120696,46.0,42.0,7
+Secunderabad Pump Works,30,1787818,655962,34.0,19.0,8
+Bidar Steel Structures,30,3169480,1119230,32.0,24.0,9
+Apex Fabricators Pvt Ltd,30,633660,0,0.0,,10
+Hitech City Facilities LLP,30,2096152,0,0.0,,10
+Vizag Marine Services Pvt Ltd,45,1699082,0,0.0,,10

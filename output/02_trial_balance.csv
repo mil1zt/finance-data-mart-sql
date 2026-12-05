@@ -1,0 +1,48 @@
+account_code,account_name,schedule_iii_line,opening,gl_movement,unadjusted_closing,adjustments,adjusted_closing
+1000,Cash in Hand,Cash and cash equivalents,50000,25810,75810,0,75810
+1010,Bank - Current Account,Cash and cash equivalents,2500000,4821025,7321025,801742,8122767
+1100,Trade Receivables,Trade receivables,12978473,1405450,14383923,-354165,14029758
+1200,Inventory,Inventories,6000000,0,6000000,-1300000,4700000
+1300,Prepaid Expenses,Other current assets,0,0,0,142027,142027
+1310,Input GST,Other current assets,0,100842,100842,0,100842
+1320,TDS Receivable,Other current assets,120000,3718,123718,0,123718
+1400,Security Deposit - Warehouse,Other non-current financial assets,900000,0,900000,0,900000
+1500,Furniture & Fixtures,"Property, plant and equipment",800000,0,800000,0,800000
+1510,Computers,"Property, plant and equipment",600000,0,600000,180000,780000
+1520,Vehicles,"Property, plant and equipment",2200000,0,2200000,-800000,1400000
+1590,Accumulated Depreciation,"Property, plant and equipment",-2210637,0,-2210637,521224,-1689413
+2000,Trade Payables,Trade payables,-5625152,-1048568,-6673720,-574424,-7248144
+2100,Output GST,Other current liabilities,0,0,0,0,0
+2110,GST Payable (Net),Other current liabilities,-320000,320000,0,0,0
+2200,TDS Payable,Other current liabilities,-43600,19172,-24428,-38000,-62428
+2300,Salaries Payable,Other current liabilities,-482000,482000,0,-482000,-482000
+2400,Accrued Expenses,Other current liabilities,-104200,44200,-60000,-78600,-138600
+2500,Term Loan,Borrowings,-3000000,200000,-2800000,100000,-2700000
+2600,Provision for Income Tax,Current tax liabilities (net),0,0,0,-1130499,-1130499
+3000,Share Capital,Equity share capital,-2000000,0,-2000000,0,-2000000
+3100,Retained Earnings,Other equity,-12362884,0,-12362884,0,-12362884
+4000,Sales,Revenue from operations,0,-24101300,-24101300,0,-24101300
+4010,Sales Returns,Revenue from operations,0,40000,40000,0,40000
+4100,Other Income,Other income,0,-250000,-250000,162329,-87671
+5000,Purchases,Purchases of stock-in-trade,0,14718500,14718500,0,14718500
+5010,Purchase Returns,Purchases of stock-in-trade,0,-30000,-30000,0,-30000
+5100,Changes in Inventories,Changes in inventories of stock-in-trade,0,0,0,1300000,1300000
+6000,Salaries & Wages,Employee benefits expense,0,1040000,1040000,520000,1560000
+6100,Rent,Other expenses,0,450000,450000,0,450000
+6200,Electricity,Other expenses,0,91400,91400,48600,140000
+6300,Professional Fees,Other expenses,0,165000,165000,0,165000
+6310,Audit Fees,Other expenses,0,0,0,30000,30000
+6400,Freight Outward,Other expenses,0,690180,690180,0,690180
+6500,Repairs & Maintenance,Other expenses,0,70500,70500,0,70500
+6600,Bank Charges,Finance costs,0,1298,1298,1180,2478
+6700,Depreciation,Depreciation and amortisation expense,0,0,0,116447,116447
+6800,Interest on Term Loan,Finance costs,0,54083,54083,25667,79750
+6900,Office Expenses,Other expenses,0,236190,236190,-180000,56190
+6910,Staff Welfare,Employee benefits expense,0,75000,75000,0,75000
+6920,Insurance,Other expenses,0,120000,120000,-89753,30247
+6930,Software Subscriptions,Other expenses,0,60000,60000,-52274,7726
+6940,Internet & Telephone,Other expenses,0,10500,10500,0,10500
+6950,Sales Commission,Other expenses,0,120000,120000,0,120000
+6960,Travel,Other expenses,0,65000,65000,0,65000
+6970,Interest on Late Statutory Payments,Finance costs,0,0,0,0,0
+7100,Income Tax Expense,Tax expense,0,0,0,1130499,1130499

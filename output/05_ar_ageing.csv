@@ -1,0 +1,30 @@
+customer,reference,doc_date,due_date,open_amount,days_outstanding,bucket,status
+Bidar Steel Structures,STS/26-27/0298,2026-12-07,2027-01-06,655136,24,0-30,Not due
+Bidar Steel Structures,STS/26-27/0299,2026-12-08,2027-01-07,464094,23,0-30,Not due
+Chennai Conveyor Systems Pvt Ltd,STS/26-27/0284,2026-11-13,2027-01-12,642274,48,31-60,Not due
+Chennai Conveyor Systems Pvt Ltd,STS/26-27/0301,2026-12-15,2027-02-13,430582,16,0-30,Not due
+Chennai Conveyor Systems Pvt Ltd,STS/26-27/0309,2026-12-31,2027-03-01,415124,0,0-30,Not due
+Godavari Engineering Works,STS/26-27/0277,2026-11-04,2026-12-19,228448,57,31-60,Overdue
+Godavari Engineering Works,STS/26-27/0283,2026-11-11,2026-12-26,566164,50,31-60,Overdue
+Godavari Engineering Works,STS/CN/26-27/007,2026-11-24,2027-01-08,-47200,37,31-60,Not due
+Godavari Engineering Works,STS/26-27/0290,2026-11-27,2027-01-11,542918,34,31-60,Not due
+Godavari Engineering Works,STS/26-27/0305,2026-12-23,2027-02-06,306092,8,0-30,Not due
+Kurnool Power Equipments,STS/26-27/0288,2026-11-21,2027-01-05,582802,40,31-60,Not due
+Kurnool Power Equipments,STS/26-27/0304,2026-12-17,2027-01-31,558966,14,0-30,Not due
+Medak Auto Components Pvt Ltd,STS/26-27/0276,2026-11-03,2027-01-02,638380,58,31-60,Not due
+Medak Auto Components Pvt Ltd,STS/26-27/0280,2026-11-09,2027-01-08,515660,52,31-60,Not due
+Medak Auto Components Pvt Ltd,STS/26-27/0289,2026-11-21,2027-01-20,447810,40,31-60,Not due
+Medak Auto Components Pvt Ltd,STS/26-27/0302,2026-12-15,2027-02-13,518846,16,0-30,Not due
+Nalgonda Precision Castings Pvt Ltd,STS/26-27/0295,2026-12-03,2027-01-02,575368,28,0-30,Not due
+Nalgonda Precision Castings Pvt Ltd,STS/26-27/0296,2026-12-03,2027-01-02,315768,28,0-30,Not due
+Nalgonda Precision Castings Pvt Ltd,STS/26-27/0297,2026-12-04,2027-01-03,578790,27,0-30,Not due
+Nalgonda Precision Castings Pvt Ltd,STS/26-27/0308,2026-12-30,2027-01-29,555072,1,0-30,Not due
+Pune Hydraulics Pvt Ltd,STS/26-27/0285,2026-11-16,2027-01-15,547284,45,31-60,Not due
+Pune Hydraulics Pvt Ltd,STS/26-27/0292,2026-11-30,2027-01-29,442028,31,31-60,Not due
+Pune Hydraulics Pvt Ltd,STS/26-27/0306,2026-12-23,2027-02-21,585280,8,0-30,Not due
+Secunderabad Pump Works,STS/26-27/0300,2026-12-12,2027-01-11,655962,19,0-30,Not due
+Warangal Agro Machinery,STS/26-27/0279,2026-11-05,2026-12-20,575085,56,31-60,Overdue
+Warangal Agro Machinery,STS/26-27/0291,2026-11-30,2027-01-14,344925,31,31-60,Not due
+Warangal Agro Machinery,STS/26-27/0293,2026-12-02,2027-01-16,391335,29,0-30,Not due
+Warangal Agro Machinery,STS/26-27/0303,2026-12-16,2027-01-30,534555,15,0-30,Not due
+Warangal Agro Machinery,STS/26-27/0307,2026-12-25,2027-02-08,462210,6,0-30,Not due

@@ -1,0 +1,8 @@
+check_name,issues
+Vouchers where debits <> credits,0
+Lines carrying both a debit and a credit,0
+Lines with a zero amount,1
+Lines dated outside Q3 (1 Oct - 31 Dec 2026),0
+Lines posted to an account not in the chart of accounts,0
+Receivable or payable lines without a party,0
+Opening trial balance out of balance (count),0
